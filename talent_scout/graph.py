@@ -1,14 +1,20 @@
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langgraph.checkpoint.memory import InMemorySaver
+from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
 from langgraph.graph import END, START, StateGraph
 from langgraph.types import interrupt
 
 from .adzuna import make_jobs_tool
-from .models import MARKETS, HiringRequirements, IntakeResult, ScoutState, SearchPlan, Settings
+from .analysis import SkillAnalysis
+from .brief import MarketBrief
+from .market import MarketState, add_market_nodes
+from .models import MARKETS, HiringRequirements, IntakeResult, Posting, ScoutState, SearchPlan, Settings
 from .relevance import deduplicate, normalize, relevant
+from .statistics import MarketStatistics
 
 MAX_SEARCH_RETRIES = 2
+MAX_CLARIFICATION_ROUNDS = 3
 GENERIC_ROLES = {"engineer", "analyst", "developer", "manager", "specialist", "consultant", "associate"}
 VAGUE = {"", "anything", "any", "anywhere", "whatever", "not sure", "i don t know", "no preference", "same"}
 INTAKE_INSTRUCTIONS = (
@@ -31,7 +37,7 @@ def checked_requirements(requirements: HiringRequirements) -> HiringRequirements
     return HiringRequirements.model_validate(values)
 
 
-def build_graph(settings: Settings, client, model=None):
+def build_graph(settings: Settings, client, model=None, *, market_brief: bool = False):
     if model is None:
         model = ChatGoogleGenerativeAI(
             model=settings.gemini_model,
@@ -69,14 +75,21 @@ def build_graph(settings: Settings, client, model=None):
                     questions.append("Which city or region and country should the search cover?")
         return {**initial, "requirements": requirements, "questions": questions}
 
-    def clarify(state: ScoutState) -> ScoutState:
+    def clarify(state: MarketState) -> MarketState:
         reply = interrupt({"questions": state["questions"]})
         if isinstance(reply, str):
             reply = [reply]
         answers = [answer.strip() for answer in reply if isinstance(answer, str)] if isinstance(reply, list) else []
+        update: MarketState = {"answers": answers}
+        if market_brief:
+            questions = state["questions"]
+            update["clarification_history"] = [
+                *state.get("clarification_history", []),
+                {"questions": questions, "answers": (answers + [""] * len(questions))[:len(questions)]},
+            ]
         unresolved = "Clarification did not establish a specific role and location. Start a new run with those details."
         if not any(normalize(answer) not in VAGUE for answer in answers):
-            return {"answers": answers, "errors": [unresolved]}
+            return {**update, "errors": [unresolved]}
         existing = state["requirements"]
         try:
             parsed = intake_model.invoke([
@@ -90,15 +103,24 @@ def build_graph(settings: Settings, client, model=None):
                 ),
             ])
         except Exception as exc:
-            return {"answers": answers, "errors": [f"Gemini clarification failed ({type(exc).__name__})."]}
+            return {**update, "errors": [f"Gemini clarification failed ({type(exc).__name__})."]}
         merged = {
             field: value if value is not None else getattr(parsed.requirements, field)
             for field, value in existing.model_dump().items()
         }
         requirements = checked_requirements(HiringRequirements.model_validate(merged))
-        update: ScoutState = {"requirements": requirements, "answers": answers}
+        update["requirements"] = requirements
         if not (requirements.role and requirements.location and requirements.country):
-            update["errors"] = [unresolved]
+            if market_brief and len(update["clarification_history"]) < MAX_CLARIFICATION_ROUNDS:
+                questions = list(dict.fromkeys(parsed.questions))
+                if not questions:
+                    if not requirements.role:
+                        questions.append("What specific role are you hiring for?")
+                    if not (requirements.location and requirements.country):
+                        questions.append("Which city or region and country should the search cover?")
+                update["questions"] = questions
+            else:
+                update["errors"] = [unresolved]
         return update
 
     def plan_search(state: ScoutState) -> ScoutState:
@@ -226,7 +248,10 @@ def build_graph(settings: Settings, client, model=None):
         return "clarify" if state["questions"] else "plan_search"
 
     def after_clarification(state: ScoutState):
-        return "finish" if state["errors"] else "plan_search"
+        if state["errors"]:
+            return "finish"
+        req = state["requirements"]
+        return "plan_search" if req.role and req.location and req.country else "clarify"
 
     def after_planning(state: ScoutState):
         return "finish" if state["errors"] else "search"
@@ -236,7 +261,7 @@ def build_graph(settings: Settings, client, model=None):
             return "finish"
         return "broaden" if state["search_retries"] < MAX_SEARCH_RETRIES else "finish"
 
-    graph = StateGraph(ScoutState)
+    graph = StateGraph(MarketState if market_brief else ScoutState)
     graph.add_node("intake", intake)
     graph.add_node("clarify", clarify)
     graph.add_node("plan_search", plan_search)
@@ -246,10 +271,18 @@ def build_graph(settings: Settings, client, model=None):
     graph.add_node("finish", finish)
     graph.add_edge(START, "intake")
     graph.add_conditional_edges("intake", after_intake, ["clarify", "plan_search", "finish"])
-    graph.add_conditional_edges("clarify", after_clarification, ["plan_search", "finish"])
+    graph.add_conditional_edges("clarify", after_clarification, ["plan_search", "finish", "clarify"])
     graph.add_conditional_edges("plan_search", after_planning, ["search", "finish"])
     graph.add_edge("search", "filter_postings")
     graph.add_conditional_edges("filter_postings", check_sufficiency, ["broaden", "finish"])
     graph.add_edge("broaden", "plan_search")
-    graph.add_edge("finish", END)
-    return graph.compile(checkpointer=InMemorySaver())
+    if market_brief:
+        add_market_nodes(graph, settings, model)
+        graph.add_edge("generate_brief", END)
+    else:
+        graph.add_edge("finish", END)
+    checkpoint_types = [HiringRequirements, SearchPlan, Posting, SkillAnalysis, MarketStatistics, MarketBrief]
+    serializer = JsonPlusSerializer(allowed_msgpack_modules=[
+        (schema.__module__, schema.__name__) for schema in checkpoint_types
+    ])
+    return graph.compile(checkpointer=InMemorySaver(serde=serializer))

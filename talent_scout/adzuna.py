@@ -46,6 +46,11 @@ def normalize_posting(raw: object, country: str) -> Posting | None:
     salary_min = optional_value(SALARY, raw.get("salary_min"))
     salary_max = optional_value(SALARY, raw.get("salary_max"))
     has_salary = salary_min is not None or salary_max is not None
+    raw_period = clean_text(raw.get("salary_period"))
+    salary_period = {
+        "annual": "annual", "year": "annual", "yearly": "annual",
+        "monthly": "monthly", "month": "monthly", "hourly": "hourly", "hour": "hourly",
+    }.get(raw_period.casefold(), "unknown") if raw_period else "annual"
     flag = raw.get("salary_is_predicted")
     provenance = "unknown"
     if has_salary and flag in (1, "1"):
@@ -65,6 +70,11 @@ def normalize_posting(raw: object, country: str) -> Posting | None:
         salary_max=salary_max,
         salary_currency=MARKETS[country] if has_salary else None,
         salary_provenance=provenance,
+        salary_period=salary_period,
+        salary_invalid=(
+            (raw.get("salary_min") is not None and salary_min is None)
+            or (raw.get("salary_max") is not None and salary_max is None)
+        ),
     )
 
 

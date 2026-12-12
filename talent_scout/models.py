@@ -31,6 +31,9 @@ class Settings(BaseSettings):
     adzuna_max_pages: int = Field(2, ge=1, le=3)
     adzuna_timeout: float = Field(10, gt=0, le=60)
     adzuna_http_retries: int = Field(1, ge=0, le=2)
+    analysis_batch_size: int = Field(16, ge=1, le=40)
+    analysis_description_chars: int = Field(2500, ge=200, le=3500)
+    analysis_retries: int = Field(1, ge=0, le=2)
 
     @field_validator("google_api_key", "adzuna_app_id", "adzuna_app_key", mode="before")
     @classmethod
@@ -80,6 +83,8 @@ class Posting(BaseModel):
     salary_max: float | None = None
     salary_currency: CurrencyCode | None = None
     salary_provenance: Literal["employer_disclosed", "estimated", "unknown"] = "unknown"
+    salary_period: Literal["annual", "monthly", "hourly", "unknown"] = "annual"
+    salary_invalid: bool = False
 
 
 class ScoutState(TypedDict, total=False):

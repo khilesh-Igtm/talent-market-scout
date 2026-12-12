@@ -4,4 +4,5 @@ langchain-google-genai==4.6.0
 pydantic>=2.7,<3
 pydantic-settings>=2,<3
 httpx>=0.28,<1
+streamlit>=1.55,<2
 
