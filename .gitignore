@@ -24,9 +24,12 @@ outputs/
 reports/
 *.json
 !package.json
+!samples/clear-request/brief.json
+!samples/ambiguous-request/brief.json
 
 # IDE & OS Files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+DEMO_SCRIPT.md

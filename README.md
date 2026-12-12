@@ -1,19 +1,34 @@
 # Talent Market Scout
 
-Talent Market Scout collects relevant Adzuna postings for a natural-language hiring request and turns them into a recruiter-facing market brief. Streamlit presents the evidence and offers JSON and Markdown downloads. The collection CLI remains available.
+A job title and location tell a recruiter what to search for, but provide little evidence about hiring demand, compensation, or common skills. Talent Market Scout turns a natural-language hiring request into a brief grounded in a sample of relevant Adzuna postings.
+
+- Clarifies ambiguous requests before searching and resumes the same run after the recruiter answers.
+- Searches real postings through a Gemini tool call, deduplicates results, and broadens the search at most twice.
+- Produces a five-section brief with traceable posting evidence, confidence tags, and matching JSON and Markdown exports.
+
+**Stack** · Python 3.12, LangGraph, LangChain, Gemini, Adzuna, HTTPX, Pydantic, Streamlit, and pytest.
 
 ## Setup
 
-From the project directory in PowerShell with Python 3.12 installed:
+Install Python 3.12 and Git, and obtain Gemini and Adzuna API credentials. In PowerShell, run the following from the directory where you keep projects.
 
 ```powershell
+git clone https://github.com/khilesh-Igtm/talent-market-scout.git
+Set-Location talent-market-scout
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 Copy-Item .env.example .env
 notepad .env
 ```
 
-Fill in `GOOGLE_API_KEY`, `ADZUNA_APP_ID` and `ADZUNA_APP_KEY`. Keep the example `GEMINI_MODEL=gemini-3.8-flash` or set a model available to your account that supports function calling and structured output. Gemini handles extraction and planning with structured output, and emits the job-search function call in a separate request. [Gemini model capabilities](https://aistudio.google.com/docs/models/gemini-3.8-flash) · [Adzuna API access](https://developer.adzuna.com/overview)
+| Environment variable | Use |
+| --- | --- |
+| `GOOGLE_API_KEY` | Gemini API key |
+| `GEMINI_MODEL` | A Gemini model available to your account that supports function calling and structured output. The template uses `gemini-3.8-flash`. |
+| `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` | Adzuna application credentials |
+| Optional settings in [`.env.example`](.env.example) | Search lookback and target, pagination, timeouts, and analysis batch and retry limits |
+
+Put credentials in the local `.env` file. The template documents the supported settings. [Gemini model capabilities](https://aistudio.google.com/docs/models/gemini-3.8-flash) · [Adzuna API access](https://developer.adzuna.com/overview)
 
 ## Run the Streamlit app
 
@@ -32,13 +47,13 @@ Try `Data Analyst, Bangalore` for a direct run or `Engineer, Texas` and answer `
 
 For the second request, answer the clarification prompt with `Software Engineer`. The CLI writes prompts to stderr and the final JSON to stdout. An unresolved request or provider error exits with status 2 and includes any evidence already collected.
 
-Add `--brief-dir` to run market analysis and save both files:
+Add `--brief-dir` to run market analysis and save both files.
 
 ```powershell
 .\.venv\Scripts\python.exe -m talent_scout "Data Analyst, Bangalore" --brief-dir .\reports
 ```
 
-## Workflow
+## Architecture
 
 ```mermaid
 flowchart LR
@@ -57,10 +72,13 @@ flowchart LR
     F -->|Target reached, retry limit, or provider error| H
     H --> I[Batch skill extraction]
     I --> J[Aggregate market statistics]
-    J --> K[Validate and render market brief]
+    J --> K[Generate and validate market brief]
+    K --> L([End])
 ```
 
-Market brief runs support up to three clarification rounds. The collection-only CLI keeps its single-round flow. Resume uses the same thread ID. Searches default to a 30-day lookback and a target of 12 postings. Up to two broadening retries can extend the lookback and try equivalent titles. Location, country and explicit seniority or work arrangement carry through each round. The tool checks the Gemini call against the plan before using it. Adzuna pagination and HTTP retries have independent limits in `.env.example`.
+The typed state holds requirements, clarification history, the plan, postings, the broadening count, analysis, and the brief. Conditional edges handle intake ambiguity, validation after clarification, planning failure, and search sufficiency. `interrupt()` pauses inside the clarification node. `InMemorySaver` stores the graph state, and `Command(resume=...)` resumes with the same thread ID. Brief runs support up to three clarification rounds. Collection-only CLI runs end after evidence collection and allow one clarification round.
+
+Gemini plans the search with structured output and separately emits arguments for the bound LangChain `search_adzuna_jobs` tool. The graph validates those arguments against the approved plan before execution. The default search starts at 30 days and targets 12 relevant postings. Broadening can extend the lookback or try equivalent titles while retaining the same hiring scope. Pagination and HTTP retries have separate limits.
 
 Relevance checks use title phrases, Adzuna location labels and explicit seniority or work-arrangement markers when requested. Sparse job descriptions and location labels can reduce coverage. Salary provenance comes from Adzuna's prediction flag when present. Salary values stay in the source market's currency. [Adzuna search response](https://developer.adzuna.com/docs/search)
 
@@ -74,6 +92,20 @@ Relevance checks use title phrases, Adzuna location labels and explicit seniorit
 - **Hiring outlook** estimates employer posting pressure. A Medium or High confidence sample with at least 20 recent postings and eight employers gives *Hard to fill*. With at least 12 collected postings, at most three recent postings, and at most three employers it gives *Favourable*. All other cases use *Competitive*, including limited-evidence cases. Candidate supply and time-to-hire are outside the sample.
 
 Gemini uses a validated selection schema to prioritize approved summary facts, findings, titles, and skills. The program supplies the computed numbers and evidence, checks the selected references and renders both file formats from the same report. A failed model selection falls back to the verified findings.
+
+## Verified example runs
+
+| Hiring request | Briefs | Execution notes |
+| --- | --- | --- |
+| Data Analyst, Bangalore | [JSON](samples/clear-request/brief.json) · [Markdown](samples/clear-request/brief.md) | [Run notes](samples/clear-request/run-notes.md) |
+| Engineer, Texas | [JSON](samples/ambiguous-request/brief.json) · [Markdown](samples/ambiguous-request/brief.md) | [Run notes and clarification transcript](samples/ambiguous-request/run-notes.md) |
+
+## Known limitations
+
+- Job-board coverage, query scope, and available descriptions shape the sample. Posting volume gives a directional view of employer demand.
+- Salary estimates and mismatched currencies are excluded from compensation statistics. Sparse disclosures can leave the median and salary recommendation unavailable.
+- Exact-text skill checks reduce unsupported claims. They can miss skills in shortened descriptions or phrased differently from model output.
+- Checkpoints live in memory for the current process. Restarting it clears the run.
 
 ## Tests
 

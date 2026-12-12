@@ -1,0 +1,756 @@
+{
+  "summary": [
+    "The Adzuna search collected 32 unique relevant postings for Data Analyst in Bangalore.",
+    "The sample includes 32 postings dated within the last 30 days.",
+    "The median disclosed annual salary was INR 1,450,000.00."
+  ],
+  "insights": {
+    "findings": [
+      {
+        "topic": "Demand",
+        "finding": "The Adzuna search collected 32 unique relevant postings for Data Analyst in Bangalore. The sample includes 32 postings dated within the last 30 days.",
+        "confidence": "High",
+        "supporting_count": 32,
+        "evidence_ids": [
+          "adzuna:5999173526",
+          "adzuna:5999171090",
+          "adzuna:5998119869",
+          "adzuna:5997996462",
+          "adzuna:5997131553",
+          "adzuna:5996926719",
+          "adzuna:5996767200",
+          "adzuna:5996267978",
+          "adzuna:5996252513",
+          "adzuna:5995667225",
+          "adzuna:5995666089",
+          "adzuna:5994548741",
+          "adzuna:5994272064",
+          "adzuna:5993508417",
+          "adzuna:5993356835",
+          "adzuna:5992087736",
+          "adzuna:5991319463",
+          "adzuna:5990723811",
+          "adzuna:5990446853",
+          "adzuna:5989815714",
+          "adzuna:5989807319",
+          "adzuna:5989783492",
+          "adzuna:5989225267",
+          "adzuna:5988869393",
+          "adzuna:5988869388",
+          "adzuna:5987462482",
+          "adzuna:5987239980",
+          "adzuna:5987233012",
+          "adzuna:5986177203",
+          "adzuna:5984919007",
+          "adzuna:5983734064",
+          "adzuna:5967974292"
+        ],
+        "caveat": "Adzuna returned a bounded search sample. Employer and date coverage depend on source metadata."
+      },
+      {
+        "topic": "Compensation",
+        "finding": "The median disclosed annual salary was INR 1,450,000.00.",
+        "confidence": "Low",
+        "supporting_count": 3,
+        "evidence_ids": [
+          "adzuna:5997996462",
+          "adzuna:5987233012",
+          "adzuna:5967974292"
+        ],
+        "caveat": "Annual statistics use valid employer-disclosed pay in one currency. Estimated pay is excluded."
+      },
+      {
+        "topic": "Skills",
+        "finding": "SQL was the most mentioned extracted skill, appearing in 3 analysed postings.",
+        "confidence": "Low",
+        "supporting_count": 3,
+        "evidence_ids": [
+          "adzuna:5998119869",
+          "adzuna:5996767200",
+          "adzuna:5983734064"
+        ],
+        "caveat": "Skill frequency uses successfully analysed descriptions, which may be truncated by the source."
+      }
+    ],
+    "statistics": {
+      "collected": 32,
+      "analysed": 32,
+      "analysis_percent": 100.0,
+      "as_of": "2026-12-12",
+      "recent_count": 32,
+      "date_distribution": {
+        "2026-11-16": 1,
+        "2026-12-01": 2,
+        "2026-12-02": 1,
+        "2026-12-03": 3,
+        "2026-12-04": 6,
+        "2026-12-05": 3,
+        "2026-12-06": 1,
+        "2026-12-07": 2,
+        "2026-12-08": 2,
+        "2026-12-09": 4,
+        "2026-12-10": 5,
+        "2026-12-11": 2
+      },
+      "employers": [
+        {
+          "label": "BlackRock",
+          "supporting_ids": [
+            "adzuna:5999171090",
+            "adzuna:5996267978"
+          ],
+          "percent": null,
+          "count": 2
+        },
+        {
+          "label": "Eurofins GSC IT DC",
+          "supporting_ids": [
+            "adzuna:5988869393",
+            "adzuna:5988869388"
+          ],
+          "percent": null,
+          "count": 2
+        },
+        {
+          "label": "Euromonitor",
+          "supporting_ids": [
+            "adzuna:5993356835",
+            "adzuna:5986177203"
+          ],
+          "percent": null,
+          "count": 2
+        },
+        {
+          "label": "Labcorp",
+          "supporting_ids": [
+            "adzuna:5995667225",
+            "adzuna:5992087736"
+          ],
+          "percent": null,
+          "count": 2
+        },
+        {
+          "label": "Smiths Detection",
+          "supporting_ids": [
+            "adzuna:5996767200",
+            "adzuna:5983734064"
+          ],
+          "percent": null,
+          "count": 2
+        },
+        {
+          "label": "7-Eleven Global Solution Center – India",
+          "supporting_ids": [
+            "adzuna:5994548741"
+          ],
+          "percent": null,
+          "count": 1
+        },
+        {
+          "label": "ascendion",
+          "supporting_ids": [
+            "adzuna:5987239980"
+          ],
+          "percent": null,
+          "count": 1
+        },
+        {
+          "label": "Azira",
+          "supporting_ids": [
+            "adzuna:5998119869"
+          ],
+          "percent": null,
+          "count": 1
+        },
+        {
+          "label": "Citigroup",
+          "supporting_ids": [
+            "adzuna:5997131553"
+          ],
+          "percent": null,
+          "count": 1
+        },
+        {
+          "label": "Danaher Corporation",
+          "supporting_ids": [
+            "adzuna:5995666089"
+          ],
+          "percent": null,
+          "count": 1
+        }
+      ],
+      "skills": [
+        {
+          "label": "SQL",
+          "supporting_ids": [
+            "adzuna:5998119869",
+            "adzuna:5996767200",
+            "adzuna:5983734064"
+          ],
+          "percent": 9.4,
+          "count": 3
+        },
+        {
+          "label": "ai",
+          "supporting_ids": [
+            "adzuna:5988869393",
+            "adzuna:5988869388"
+          ],
+          "percent": 6.2,
+          "count": 2
+        },
+        {
+          "label": "application development",
+          "supporting_ids": [
+            "adzuna:5988869393",
+            "adzuna:5988869388"
+          ],
+          "percent": 6.2,
+          "count": 2
+        },
+        {
+          "label": "business intelligence",
+          "supporting_ids": [
+            "adzuna:5988869393",
+            "adzuna:5988869388"
+          ],
+          "percent": 6.2,
+          "count": 2
+        },
+        {
+          "label": "data analytics",
+          "supporting_ids": [
+            "adzuna:5988869393",
+            "adzuna:5988869388"
+          ],
+          "percent": 6.2,
+          "count": 2
+        },
+        {
+          "label": "intelligent automation",
+          "supporting_ids": [
+            "adzuna:5988869393",
+            "adzuna:5988869388"
+          ],
+          "percent": 6.2,
+          "count": 2
+        },
+        {
+          "label": "Power BI",
+          "supporting_ids": [
+            "adzuna:5996767200",
+            "adzuna:5983734064"
+          ],
+          "percent": 6.2,
+          "count": 2
+        },
+        {
+          "label": "analytics",
+          "supporting_ids": [
+            "adzuna:5996767200"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "AWS",
+          "supporting_ids": [
+            "adzuna:5998119869"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "azure cloud technologies",
+          "supporting_ids": [
+            "adzuna:5967974292"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "data engineering",
+          "supporting_ids": [
+            "adzuna:5996767200"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "data modelling",
+          "supporting_ids": [
+            "adzuna:5996767200"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "data warehousing",
+          "supporting_ids": [
+            "adzuna:5984919007"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "dax",
+          "supporting_ids": [
+            "adzuna:5983734064"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "ead",
+          "supporting_ids": [
+            "adzuna:5987233012"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "gis",
+          "supporting_ids": [
+            "adzuna:5998119869"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "ind as 109",
+          "supporting_ids": [
+            "adzuna:5987233012"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "lgd",
+          "supporting_ids": [
+            "adzuna:5987233012"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "pd",
+          "supporting_ids": [
+            "adzuna:5987233012"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "power query",
+          "supporting_ids": [
+            "adzuna:5983734064"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "provisioning",
+          "supporting_ids": [
+            "adzuna:5987233012"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "pyspark",
+          "supporting_ids": [
+            "adzuna:5998119869"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "Python",
+          "supporting_ids": [
+            "adzuna:5998119869"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "reporting tools",
+          "supporting_ids": [
+            "adzuna:5984919007"
+          ],
+          "percent": 3.1,
+          "count": 1
+        },
+        {
+          "label": "software engineering",
+          "supporting_ids": [
+            "adzuna:5987239980"
+          ],
+          "percent": 3.1,
+          "count": 1
+        }
+      ],
+      "compensation": {
+        "currency": "INR",
+        "median": 1450000.0,
+        "p25": 1025000.0,
+        "p75": 1525000.0,
+        "supporting_ids": [
+          "adzuna:5997996462",
+          "adzuna:5987233012",
+          "adzuna:5967974292"
+        ],
+        "disclosed_count": 3,
+        "disclosure_percent": 9.4,
+        "estimated_count": 0,
+        "exclusions": {
+          "missing_amount": 29
+        },
+        "valid_count": 3
+      },
+      "dated_ids": [
+        "adzuna:5999173526",
+        "adzuna:5999171090",
+        "adzuna:5998119869",
+        "adzuna:5997996462",
+        "adzuna:5997131553",
+        "adzuna:5996926719",
+        "adzuna:5996767200",
+        "adzuna:5996267978",
+        "adzuna:5996252513",
+        "adzuna:5995667225",
+        "adzuna:5995666089",
+        "adzuna:5994548741",
+        "adzuna:5994272064",
+        "adzuna:5993508417",
+        "adzuna:5993356835",
+        "adzuna:5992087736",
+        "adzuna:5991319463",
+        "adzuna:5990723811",
+        "adzuna:5990446853",
+        "adzuna:5989815714",
+        "adzuna:5989807319",
+        "adzuna:5989783492",
+        "adzuna:5989225267",
+        "adzuna:5988869393",
+        "adzuna:5988869388",
+        "adzuna:5987462482",
+        "adzuna:5987239980",
+        "adzuna:5987233012",
+        "adzuna:5986177203",
+        "adzuna:5984919007",
+        "adzuna:5983734064",
+        "adzuna:5967974292"
+      ],
+      "employer_count": 27,
+      "employer_label_count": 32,
+      "analysed_ids": [
+        "adzuna:5999173526",
+        "adzuna:5999171090",
+        "adzuna:5998119869",
+        "adzuna:5997996462",
+        "adzuna:5997131553",
+        "adzuna:5996926719",
+        "adzuna:5996767200",
+        "adzuna:5996267978",
+        "adzuna:5996252513",
+        "adzuna:5995667225",
+        "adzuna:5995666089",
+        "adzuna:5994548741",
+        "adzuna:5994272064",
+        "adzuna:5993508417",
+        "adzuna:5993356835",
+        "adzuna:5992087736",
+        "adzuna:5991319463",
+        "adzuna:5990723811",
+        "adzuna:5990446853",
+        "adzuna:5989815714",
+        "adzuna:5989807319",
+        "adzuna:5989783492",
+        "adzuna:5989225267",
+        "adzuna:5988869393",
+        "adzuna:5988869388",
+        "adzuna:5987462482",
+        "adzuna:5987239980",
+        "adzuna:5987233012",
+        "adzuna:5986177203",
+        "adzuna:5984919007",
+        "adzuna:5983734064",
+        "adzuna:5967974292"
+      ]
+    }
+  },
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": null,
+    "priority_skills": [
+      "SQL",
+      "business intelligence",
+      "data analytics"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Hard to fill",
+    "reason": "The sample shows substantial recent posting activity across employers."
+  },
+  "run_notes": {
+    "original_request": "Data Analyst, Bangalore",
+    "resolved_request": {
+      "role": "Data Analyst",
+      "location": "Bangalore",
+      "country": "in",
+      "seniority": null,
+      "work_arrangement": null,
+      "currency": null
+    },
+    "clarifications": [],
+    "search_assumptions": [
+      "Initial lookback is 30 days. Target is 12 postings.",
+      "Seniority was unspecified, so all levels are eligible.",
+      "Work arrangement was unspecified, so all arrangements are eligible.",
+      "Adzuna salary values use the market currency INR."
+    ],
+    "search_retries": 0,
+    "relevant_postings": 32,
+    "analysed_postings": 32,
+    "salary_disclosure_percent": 9.4,
+    "valid_salary_postings": 3,
+    "failures": [],
+    "search_log": [
+      "Search 1: Data Analyst, Junior Data Analyst, Analyst Data, Business Data Analyst within 30 days. Received 6 pages and 82 usable rows.",
+      "64 rows matched this search. 32 unique relevant postings collected."
+    ],
+    "limitations": [
+      "The posting count is a sample of employer demand. The hiring outlook is a directional proxy with no candidate-supply or time-to-hire data.",
+      "Annual pay assumes 12 months or 2,080 hours for explicitly monthly or hourly values. Adzuna bounds without a period are treated as annual.",
+      "Compensation uses a single currency. Exchange rates are unavailable. At least three comparable disclosed observations are required for quartiles.",
+      "Descriptions were unavailable for 0 postings and shortened for 0 before extraction.",
+      "Discarded 2 extracted skill mentions that could not be verified in their descriptions."
+    ],
+    "evidence": [
+      {
+        "posting_id": "adzuna:5999173526",
+        "source_id": "5999173526",
+        "url": "https://www.adzuna.in/details/5999173526?utm_medium=api",
+        "title": "Data Analyst",
+        "employer": "HSBC"
+      },
+      {
+        "posting_id": "adzuna:5999171090",
+        "source_id": "5999171090",
+        "url": "https://www.adzuna.in/details/5999171090?utm_medium=api",
+        "title": "Analyst, Data Management",
+        "employer": "BlackRock"
+      },
+      {
+        "posting_id": "adzuna:5998119869",
+        "source_id": "5998119869",
+        "url": "https://www.adzuna.in/details/5998119869?utm_medium=api",
+        "title": "GIS Analyst - Data Solutions",
+        "employer": "Azira"
+      },
+      {
+        "posting_id": "adzuna:5997996462",
+        "source_id": "5997996462",
+        "url": "https://www.adzuna.in/details/5997996462?utm_medium=api",
+        "title": "Senior Data Analyst",
+        "employer": "Scripbox"
+      },
+      {
+        "posting_id": "adzuna:5997131553",
+        "source_id": "5997131553",
+        "url": "https://www.adzuna.in/details/5997131553?utm_medium=api",
+        "title": "Data Analyst- MIS and Tableau specialist",
+        "employer": "Citigroup"
+      },
+      {
+        "posting_id": "adzuna:5996926719",
+        "source_id": "5996926719",
+        "url": "https://www.adzuna.in/details/5996926719?utm_medium=api",
+        "title": "Lead, Digital Governance and IT Data Analyst",
+        "employer": "Schneider Electric"
+      },
+      {
+        "posting_id": "adzuna:5996767200",
+        "source_id": "5996767200",
+        "url": "https://www.adzuna.in/details/5996767200?utm_medium=api",
+        "title": "Senior Data Analyst",
+        "employer": "Smiths Detection"
+      },
+      {
+        "posting_id": "adzuna:5996267978",
+        "source_id": "5996267978",
+        "url": "https://www.adzuna.in/details/5996267978?utm_medium=api",
+        "title": "Analyst, Data Management",
+        "employer": "BlackRock"
+      },
+      {
+        "posting_id": "adzuna:5996252513",
+        "source_id": "5996252513",
+        "url": "https://www.adzuna.in/details/5996252513?utm_medium=api",
+        "title": "Data Analyst II",
+        "employer": "MiQ"
+      },
+      {
+        "posting_id": "adzuna:5995667225",
+        "source_id": "5995667225",
+        "url": "https://www.adzuna.in/details/5995667225?utm_medium=api",
+        "title": "Clinical Data Analyst II",
+        "employer": "Labcorp"
+      },
+      {
+        "posting_id": "adzuna:5995666089",
+        "source_id": "5995666089",
+        "url": "https://www.adzuna.in/details/5995666089?utm_medium=api",
+        "title": "Data Analyst",
+        "employer": "Danaher Corporation"
+      },
+      {
+        "posting_id": "adzuna:5994548741",
+        "source_id": "5994548741",
+        "url": "https://www.adzuna.in/details/5994548741?utm_medium=api",
+        "title": "Senior Data Analyst",
+        "employer": "7-Eleven Global Solution Center – India"
+      },
+      {
+        "posting_id": "adzuna:5994272064",
+        "source_id": "5994272064",
+        "url": "https://www.adzuna.in/details/5994272064?utm_medium=api",
+        "title": "ANALYST DATA & INSIGHTS",
+        "employer": "TE Connectivity"
+      },
+      {
+        "posting_id": "adzuna:5993508417",
+        "source_id": "5993508417",
+        "url": "https://www.adzuna.in/details/5993508417?utm_medium=api",
+        "title": "Data Analyst-IDI-CSR COE",
+        "employer": "Sattva Consulting"
+      },
+      {
+        "posting_id": "adzuna:5993356835",
+        "source_id": "5993356835",
+        "url": "https://www.adzuna.in/details/5993356835?utm_medium=api",
+        "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+        "employer": "Euromonitor"
+      },
+      {
+        "posting_id": "adzuna:5992087736",
+        "source_id": "5992087736",
+        "url": "https://www.adzuna.in/details/5992087736?utm_medium=api",
+        "title": "Intern - Associate Data Analyst",
+        "employer": "Labcorp"
+      },
+      {
+        "posting_id": "adzuna:5991319463",
+        "source_id": "5991319463",
+        "url": "https://www.adzuna.in/details/5991319463?utm_medium=api",
+        "title": "Data Analyst- Finance",
+        "employer": "Paytm"
+      },
+      {
+        "posting_id": "adzuna:5990723811",
+        "source_id": "5990723811",
+        "url": "https://www.adzuna.in/details/5990723811?utm_medium=api",
+        "title": "Senior Data Analyst",
+        "employer": "Epsilon"
+      },
+      {
+        "posting_id": "adzuna:5990446853",
+        "source_id": "5990446853",
+        "url": "https://www.adzuna.in/details/5990446853?utm_medium=api",
+        "title": "Senior Analyst, Data Automation",
+        "employer": "Johnson and Johnson"
+      },
+      {
+        "posting_id": "adzuna:5989815714",
+        "source_id": "5989815714",
+        "url": "https://www.adzuna.in/details/5989815714?utm_medium=api",
+        "title": "Senior Analyst, Data Automation",
+        "employer": "Johnson & Johnson"
+      },
+      {
+        "posting_id": "adzuna:5989807319",
+        "source_id": "5989807319",
+        "url": "https://www.adzuna.in/details/5989807319?utm_medium=api",
+        "title": "Technical Business Analyst – Data & Digital",
+        "employer": "Resmed"
+      },
+      {
+        "posting_id": "adzuna:5989783492",
+        "source_id": "5989783492",
+        "url": "https://www.adzuna.in/details/5989783492?utm_medium=api",
+        "title": "Data Analyst",
+        "employer": "India’s first online school"
+      },
+      {
+        "posting_id": "adzuna:5989225267",
+        "source_id": "5989225267",
+        "url": "https://www.adzuna.in/details/5989225267?utm_medium=api",
+        "title": "Senior Analyst, Data Automation",
+        "employer": "J&J Family of Companies"
+      },
+      {
+        "posting_id": "adzuna:5988869393",
+        "source_id": "5988869393",
+        "url": "https://www.adzuna.in/details/5988869393?utm_medium=api",
+        "title": "Senior Data Analyst",
+        "employer": "Eurofins GSC IT DC"
+      },
+      {
+        "posting_id": "adzuna:5988869388",
+        "source_id": "5988869388",
+        "url": "https://www.adzuna.in/details/5988869388?utm_medium=api",
+        "title": "BI/Data Analyst - Power Platform",
+        "employer": "Eurofins GSC IT DC"
+      },
+      {
+        "posting_id": "adzuna:5987462482",
+        "source_id": "5987462482",
+        "url": "https://www.adzuna.in/details/5987462482?utm_medium=api",
+        "title": "Senior Data Analyst",
+        "employer": "Target"
+      },
+      {
+        "posting_id": "adzuna:5987239980",
+        "source_id": "5987239980",
+        "url": "https://www.adzuna.in/details/5987239980?utm_medium=api",
+        "title": "Data Analyst",
+        "employer": "ascendion"
+      },
+      {
+        "posting_id": "adzuna:5987233012",
+        "source_id": "5987233012",
+        "url": "https://www.adzuna.in/details/5987233012?utm_medium=api",
+        "title": "Sr. Data Analyst",
+        "employer": "Time Hack Consulting"
+      },
+      {
+        "posting_id": "adzuna:5986177203",
+        "source_id": "5986177203",
+        "url": "https://www.adzuna.in/details/5986177203?utm_medium=api",
+        "title": "(Senior) Data Analyst",
+        "employer": "Euromonitor"
+      },
+      {
+        "posting_id": "adzuna:5984919007",
+        "source_id": "5984919007",
+        "url": "https://www.adzuna.in/details/5984919007?utm_medium=api",
+        "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+        "employer": "State Street"
+      },
+      {
+        "posting_id": "adzuna:5983734064",
+        "source_id": "5983734064",
+        "url": "https://www.adzuna.in/details/5983734064?utm_medium=api",
+        "title": "Data Analyst",
+        "employer": "Smiths Detection"
+      },
+      {
+        "posting_id": "adzuna:5967974292",
+        "source_id": "5967974292",
+        "url": "https://www.adzuna.in/details/5967974292?utm_medium=api",
+        "title": "Business Analyst Data Analyst JobID JC0015828",
+        "employer": "WLEN WorldJobs LLP"
+      }
+    ]
+  }
+}

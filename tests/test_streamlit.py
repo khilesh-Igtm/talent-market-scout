@@ -27,7 +27,7 @@ class MarketGemini(ScriptedGemini):
         return super().with_structured_output(schema, method=method)
 
 
-def setup_app(monkeypatch, requirements, replies):
+def setup_app(monkeypatch, requirements, replies, *, empty=False):
     row = ad(title=requirements["role"], place=requirements["location"])
     gemini = MarketGemini(replies, {
         "title_variants": [requirements["role"]], "country": requirements["country"],
@@ -38,7 +38,7 @@ def setup_app(monkeypatch, requirements, replies):
 
     def response(request):
         calls.append(request)
-        return httpx.Response(200, json={"results": [row]})
+        return httpx.Response(200, json={"results": [] if empty else [row]})
 
     def graph(_settings, _client, **kwargs):
         client = httpx.Client(transport=httpx.MockTransport(response))
@@ -100,3 +100,18 @@ def test_streamlit_multiple_clarifications_resume_same_thread(monkeypatch):
     assert app.session_state.thread == thread
     assert len(app.session_state.report.run_notes.clarifications) == 2
     assert len(calls) == 1
+
+
+def test_niche_search_with_no_postings_still_offers_limited_exports(monkeypatch):
+    requirements = {**BANGALORE, "role": "Cryogenic Pump Design Engineer"}
+    app, calls = setup_app(monkeypatch, requirements, [{"requirements": requirements}], empty=True)
+    app.text_area[0].set_value("Cryogenic Pump Design Engineer, Bangalore")
+    click(app, "Start analysis")
+    brief = app.session_state.report
+    assert app.session_state.phase == "completed"
+    assert len(calls) == 3
+    assert brief.run_notes.search_retries == 2
+    assert brief.run_notes.relevant_postings == brief.run_notes.analysed_postings == 0
+    assert brief.recommendations.salary_band is None
+    assert all(item.confidence == "Low" and item.supporting_count == 0 for item in brief.insights.findings)
+    assert len(app.get("download_button")) == 2

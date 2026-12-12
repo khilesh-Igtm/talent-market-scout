@@ -1,5 +1,6 @@
 from datetime import datetime
 from time import sleep
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import httpx
 from langchain_core.tools import tool
@@ -33,7 +34,28 @@ def optional_value(adapter: TypeAdapter, value: object):
     return None
 
 
-def normalize_posting(raw: object, country: str) -> Posting | None:
+def evidence_url(value: object, credentials: tuple[str, ...]) -> str | None:
+    url = clean_text(value)
+    if not url:
+        return None
+    try:
+        parsed = urlsplit(url)
+    except ValueError:
+        return None
+    if parsed.scheme not in {"http", "https"} or not parsed.hostname or parsed.username is not None:
+        return None
+    if any(secret in urlunsplit(parsed._replace(query="")) for secret in credentials):
+        return None
+    query = parse_qsl(parsed.query, keep_blank_values=True)
+    public_query = [
+        (name, value) for name, value in query
+        if name.casefold() not in {"app_id", "app_key"}
+        and not any(secret in name or secret in value for secret in credentials)
+    ]
+    return urlunsplit(parsed._replace(query=urlencode(public_query))) if public_query != query else url
+
+
+def normalize_posting(raw: object, country: str, *, credentials: tuple[str, ...] = ()) -> Posting | None:
     if not isinstance(raw, dict) or not (title := clean_text(raw.get("title"))):
         return None
     location = raw.get("location")
@@ -59,7 +81,7 @@ def normalize_posting(raw: object, country: str) -> Posting | None:
         provenance = "employer_disclosed"
     return Posting(
         source_id=clean_text(source_id),
-        url=clean_text(raw.get("redirect_url")),
+        url=evidence_url(raw.get("redirect_url"), credentials),
         title=title,
         description=clean_text(raw.get("description")),
         company=clean_text(company.get("display_name")) if isinstance(company, dict) else None,
@@ -116,6 +138,9 @@ def fetch_page(client: httpx.Client, settings: Settings, url: str, params: dict)
 
 
 def make_jobs_tool(client: httpx.Client, settings: Settings):
+    app_id = settings.adzuna_app_id.get_secret_value()
+    app_key = settings.adzuna_app_key.get_secret_value()
+
     @tool
     def search_adzuna_jobs(titles: list[str], location: str, country: str, max_days: int) -> SearchBatch:
         """Search Adzuna for the approved job titles, location, country code and lookback in days."""
@@ -126,8 +151,8 @@ def make_jobs_tool(client: httpx.Client, settings: Settings):
         skipped = 0
         for title in titles:
             params = {
-                "app_id": settings.adzuna_app_id.get_secret_value(),
-                "app_key": settings.adzuna_app_key.get_secret_value(),
+                "app_id": app_id,
+                "app_key": app_key,
                 "title_only": title,
                 "where": location,
                 "max_days_old": max_days,
@@ -142,7 +167,7 @@ def make_jobs_tool(client: httpx.Client, settings: Settings):
                     break
                 batch.pages_received += 1
                 for row in rows:
-                    posting = normalize_posting(row, country)
+                    posting = normalize_posting(row, country, credentials=(app_id, app_key))
                     if posting is None:
                         skipped += 1
                     else:

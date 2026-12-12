@@ -208,6 +208,16 @@ def test_missing_or_malformed_posting_fields():
     assert any("Skipped 2" in note for note in result["run_notes"])
 
 
+def test_evidence_url_excludes_api_credentials_returned_by_adzuna():
+    url = "https://www.adzuna.in/details/2?v=job-token&utm_source=test-id&app_key=test-key&utm_medium=api"
+    with httpx.Client(transport=httpx.MockTransport(
+        lambda _: httpx.Response(200, json={"results": [ad("2", redirect_url=url)]})
+    )) as client:
+        result = build_graph(settings(), client, model()).invoke({"request": "Data Analyst, Bangalore"}, config())
+    posting, = result["postings"]
+    assert posting.url == "https://www.adzuna.in/details/2?v=job-token&utm_medium=api"
+
+
 @pytest.mark.parametrize(
     ("failure", "expected", "attempts"),
     [(401, "HTTP 401", 1), (429, "rate limit", 2), ("timeout", "timed out", 2), (200, "invalid search response", 1)],

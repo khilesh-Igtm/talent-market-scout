@@ -1,0 +1,2534 @@
+{
+  "summary": [
+    "The Adzuna search collected 119 unique relevant postings for Software Engineer in Texas.",
+    "The median disclosed annual salary was USD 140,200.00.",
+    "AWS was the most mentioned extracted skill, appearing in 10 analysed postings."
+  ],
+  "insights": {
+    "findings": [
+      {
+        "topic": "Demand",
+        "finding": "The Adzuna search collected 119 unique relevant postings for Software Engineer in Texas. The sample includes 119 postings dated within the last 30 days.",
+        "confidence": "High",
+        "supporting_count": 119,
+        "evidence_ids": [
+          "adzuna:6000755058",
+          "adzuna:6000695834",
+          "adzuna:6000695368",
+          "adzuna:6000692375",
+          "adzuna:6000673483",
+          "adzuna:6000658792",
+          "adzuna:6000646528",
+          "adzuna:6000584058",
+          "adzuna:6000583990",
+          "adzuna:6000583425",
+          "adzuna:6000583274",
+          "adzuna:6000583210",
+          "adzuna:6000570381",
+          "adzuna:6000570306",
+          "adzuna:6000565298",
+          "adzuna:6000565021",
+          "adzuna:6000564970",
+          "adzuna:6000564878",
+          "adzuna:6000564047",
+          "adzuna:6000563923",
+          "adzuna:6000563872",
+          "adzuna:6000556917",
+          "adzuna:6000556152",
+          "adzuna:6000554937",
+          "adzuna:6000554955",
+          "adzuna:6000500419",
+          "adzuna:6000491318",
+          "adzuna:6000490841",
+          "adzuna:6000488072",
+          "adzuna:6000452616",
+          "adzuna:6000452601",
+          "adzuna:6000452621",
+          "adzuna:6000452337",
+          "adzuna:6000452146",
+          "adzuna:6000451682",
+          "adzuna:6000451685",
+          "adzuna:5999924411",
+          "adzuna:5999313865",
+          "adzuna:5999248328",
+          "adzuna:5999138168",
+          "adzuna:5998964466",
+          "adzuna:5998082085",
+          "adzuna:5998081971",
+          "adzuna:5998078449",
+          "adzuna:5997949172",
+          "adzuna:5997464678",
+          "adzuna:5996744182",
+          "adzuna:5996249858",
+          "adzuna:5996114415",
+          "adzuna:5995991900",
+          "adzuna:5995879378",
+          "adzuna:5995877229",
+          "adzuna:5994797191",
+          "adzuna:5994240755",
+          "adzuna:5999928911",
+          "adzuna:5999928819",
+          "adzuna:5999928661",
+          "adzuna:5999928602",
+          "adzuna:5996261307",
+          "adzuna:5996253413",
+          "adzuna:5991787657",
+          "adzuna:5991332329",
+          "adzuna:5991328068",
+          "adzuna:5991095946",
+          "adzuna:5990067081",
+          "adzuna:5989806463",
+          "adzuna:5988266922",
+          "adzuna:5988266932",
+          "adzuna:5988266923",
+          "adzuna:5988036640",
+          "adzuna:5987874476",
+          "adzuna:5986473462",
+          "adzuna:5986400434",
+          "adzuna:5984914881",
+          "adzuna:5981365158",
+          "adzuna:5981197101",
+          "adzuna:5981044072",
+          "adzuna:5981042717",
+          "adzuna:5980909711",
+          "adzuna:5979854781",
+          "adzuna:5975258480",
+          "adzuna:5975258382",
+          "adzuna:5975258363",
+          "adzuna:5975100083",
+          "adzuna:5973283770",
+          "adzuna:5973283034",
+          "adzuna:5972841828",
+          "adzuna:5966761231",
+          "adzuna:6000451679",
+          "adzuna:6000451678",
+          "adzuna:5999906042",
+          "adzuna:5999906028",
+          "adzuna:5999906055",
+          "adzuna:5999538581",
+          "adzuna:5998794952",
+          "adzuna:5998794983",
+          "adzuna:5998112755",
+          "adzuna:5998107872",
+          "adzuna:5998069945",
+          "adzuna:5998043567",
+          "adzuna:5997438880",
+          "adzuna:5996890207",
+          "adzuna:5996788146",
+          "adzuna:5996742186",
+          "adzuna:5996257499",
+          "adzuna:5995541984",
+          "adzuna:5995244156",
+          "adzuna:5994795620",
+          "adzuna:5994794732",
+          "adzuna:5994453869",
+          "adzuna:5994220212",
+          "adzuna:5991331742",
+          "adzuna:5991331747",
+          "adzuna:5991325669",
+          "adzuna:5991191023",
+          "adzuna:5990585593",
+          "adzuna:5989976862",
+          "adzuna:5989972318",
+          "adzuna:5989800694"
+        ],
+        "caveat": "Adzuna returned a bounded search sample. Employer and date coverage depend on source metadata."
+      },
+      {
+        "topic": "Compensation",
+        "finding": "The median disclosed annual salary was USD 140,200.00.",
+        "confidence": "Medium",
+        "supporting_count": 36,
+        "evidence_ids": [
+          "adzuna:6000755058",
+          "adzuna:6000695834",
+          "adzuna:6000673483",
+          "adzuna:6000658792",
+          "adzuna:6000584058",
+          "adzuna:6000583990",
+          "adzuna:6000583425",
+          "adzuna:6000583274",
+          "adzuna:6000570381",
+          "adzuna:6000570306",
+          "adzuna:6000565298",
+          "adzuna:6000565021",
+          "adzuna:6000564970",
+          "adzuna:6000564878",
+          "adzuna:6000564047",
+          "adzuna:6000556917",
+          "adzuna:6000554937",
+          "adzuna:6000554955",
+          "adzuna:6000451682",
+          "adzuna:6000451685",
+          "adzuna:5999313865",
+          "adzuna:5997949172",
+          "adzuna:5997464678",
+          "adzuna:5995991900",
+          "adzuna:5995879378",
+          "adzuna:5995877229",
+          "adzuna:5991095946",
+          "adzuna:5987874476",
+          "adzuna:5986400434",
+          "adzuna:5981197101",
+          "adzuna:5972841828",
+          "adzuna:6000451679",
+          "adzuna:6000451678",
+          "adzuna:5999538581",
+          "adzuna:5997438880",
+          "adzuna:5995541984"
+        ],
+        "caveat": "Annual statistics use valid employer-disclosed pay in one currency. Estimated pay is excluded."
+      },
+      {
+        "topic": "Skills",
+        "finding": "AWS was the most mentioned extracted skill, appearing in 10 analysed postings.",
+        "confidence": "Low",
+        "supporting_count": 10,
+        "evidence_ids": [
+          "adzuna:6000570306",
+          "adzuna:6000564047",
+          "adzuna:6000563872",
+          "adzuna:6000451682",
+          "adzuna:6000451685",
+          "adzuna:5987874476",
+          "adzuna:6000451679",
+          "adzuna:6000451678",
+          "adzuna:5996788146",
+          "adzuna:5994795620"
+        ],
+        "caveat": "Skill frequency uses successfully analysed descriptions, which may be truncated by the source."
+      }
+    ],
+    "statistics": {
+      "collected": 119,
+      "analysed": 119,
+      "analysis_percent": 100.0,
+      "as_of": "2026-12-12",
+      "recent_count": 119,
+      "date_distribution": {
+        "2026-11-15": 1,
+        "2026-11-20": 3,
+        "2026-11-22": 4,
+        "2026-11-26": 1,
+        "2026-11-27": 4,
+        "2026-11-28": 1,
+        "2026-12-01": 1,
+        "2026-12-02": 2,
+        "2026-12-03": 5,
+        "2026-12-04": 5,
+        "2026-12-05": 9,
+        "2026-12-08": 7,
+        "2026-12-09": 13,
+        "2026-12-10": 13,
+        "2026-12-11": 43,
+        "2026-12-12": 7
+      },
+      "employers": [
+        {
+          "label": "Oracle",
+          "supporting_ids": [
+            "adzuna:5994797191",
+            "adzuna:5999928911",
+            "adzuna:5999928819",
+            "adzuna:5999928661",
+            "adzuna:5999928602",
+            "adzuna:5996261307",
+            "adzuna:5991332329",
+            "adzuna:5989806463",
+            "adzuna:5986473462",
+            "adzuna:5986400434",
+            "adzuna:5984914881",
+            "adzuna:5980909711",
+            "adzuna:5975258480",
+            "adzuna:5975258382",
+            "adzuna:5975258363",
+            "adzuna:5972841828"
+          ],
+          "percent": null,
+          "count": 16
+        },
+        {
+          "label": "JPMorgan Chase Bank, N.A.",
+          "supporting_ids": [
+            "adzuna:6000452616",
+            "adzuna:6000452601",
+            "adzuna:6000452621",
+            "adzuna:5996744182",
+            "adzuna:5991787657",
+            "adzuna:5998794952",
+            "adzuna:5998794983",
+            "adzuna:5995244156"
+          ],
+          "percent": null,
+          "count": 8
+        },
+        {
+          "label": "Pinnacle Technical Resources",
+          "supporting_ids": [
+            "adzuna:6000570381",
+            "adzuna:6000570306",
+            "adzuna:6000565298",
+            "adzuna:6000565021",
+            "adzuna:6000564970",
+            "adzuna:6000564878",
+            "adzuna:6000564047",
+            "adzuna:6000563872"
+          ],
+          "percent": null,
+          "count": 8
+        },
+        {
+          "label": "Deloitte",
+          "supporting_ids": [
+            "adzuna:6000452337",
+            "adzuna:5998082085",
+            "adzuna:5998081971",
+            "adzuna:5988266922",
+            "adzuna:5988266932",
+            "adzuna:5988266923"
+          ],
+          "percent": null,
+          "count": 6
+        },
+        {
+          "label": "Maximus",
+          "supporting_ids": [
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5994795620"
+          ],
+          "percent": null,
+          "count": 5
+        },
+        {
+          "label": "DataAnnotation",
+          "supporting_ids": [
+            "adzuna:6000695368",
+            "adzuna:6000692375",
+            "adzuna:6000491318",
+            "adzuna:6000490841"
+          ],
+          "percent": null,
+          "count": 4
+        },
+        {
+          "label": "JPMorgan Chase",
+          "supporting_ids": [
+            "adzuna:5991328068",
+            "adzuna:5998112755",
+            "adzuna:5994794732",
+            "adzuna:5989800694"
+          ],
+          "percent": null,
+          "count": 4
+        },
+        {
+          "label": "Cisco",
+          "supporting_ids": [
+            "adzuna:5999906042",
+            "adzuna:5999906028",
+            "adzuna:5999906055"
+          ],
+          "percent": null,
+          "count": 3
+        },
+        {
+          "label": "CVS Health",
+          "supporting_ids": [
+            "adzuna:5998078449",
+            "adzuna:5997464678",
+            "adzuna:5996249858"
+          ],
+          "percent": null,
+          "count": 3
+        },
+        {
+          "label": "DTN",
+          "supporting_ids": [
+            "adzuna:5994220212",
+            "adzuna:5991191023",
+            "adzuna:5990585593"
+          ],
+          "percent": null,
+          "count": 3
+        }
+      ],
+      "skills": [
+        {
+          "label": "AWS",
+          "supporting_ids": [
+            "adzuna:6000570306",
+            "adzuna:6000564047",
+            "adzuna:6000563872",
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:5987874476",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5996788146",
+            "adzuna:5994795620"
+          ],
+          "percent": 8.4,
+          "count": 10
+        },
+        {
+          "label": "java",
+          "supporting_ids": [
+            "adzuna:6000583425",
+            "adzuna:6000570381",
+            "adzuna:6000563872",
+            "adzuna:6000488072",
+            "adzuna:5999928661",
+            "adzuna:5991332329",
+            "adzuna:5998112755",
+            "adzuna:5994794732",
+            "adzuna:5989972318",
+            "adzuna:5989800694"
+          ],
+          "percent": 8.4,
+          "count": 10
+        },
+        {
+          "label": "full stack",
+          "supporting_ids": [
+            "adzuna:5998112755",
+            "adzuna:5996788146",
+            "adzuna:5996257499",
+            "adzuna:5994795620",
+            "adzuna:5994794732",
+            "adzuna:5991325669",
+            "adzuna:5989976862",
+            "adzuna:5989972318",
+            "adzuna:5989800694"
+          ],
+          "percent": 7.6,
+          "count": 9
+        },
+        {
+          "label": "machine learning",
+          "supporting_ids": [
+            "adzuna:6000695368",
+            "adzuna:6000692375",
+            "adzuna:6000554937",
+            "adzuna:6000491318",
+            "adzuna:6000490841",
+            "adzuna:5999138168",
+            "adzuna:5979854781"
+          ],
+          "percent": 5.9,
+          "count": 7
+        },
+        {
+          "label": "TypeScript",
+          "supporting_ids": [
+            "adzuna:6000658792",
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5996890207",
+            "adzuna:5994795620"
+          ],
+          "percent": 5.9,
+          "count": 7
+        },
+        {
+          "label": ".net",
+          "supporting_ids": [
+            "adzuna:6000583274",
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5994795620"
+          ],
+          "percent": 5.0,
+          "count": 6
+        },
+        {
+          "label": "rest apis",
+          "supporting_ids": [
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:5991332329",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5994795620"
+          ],
+          "percent": 5.0,
+          "count": 6
+        },
+        {
+          "label": "C#",
+          "supporting_ids": [
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5994795620"
+          ],
+          "percent": 4.2,
+          "count": 5
+        },
+        {
+          "label": "full-stack",
+          "supporting_ids": [
+            "adzuna:6000695368",
+            "adzuna:6000692375",
+            "adzuna:6000491318",
+            "adzuna:6000490841",
+            "adzuna:5996890207"
+          ],
+          "percent": 4.2,
+          "count": 5
+        },
+        {
+          "label": "Python",
+          "supporting_ids": [
+            "adzuna:6000570306",
+            "adzuna:6000565021",
+            "adzuna:6000556152",
+            "adzuna:5999928661",
+            "adzuna:5996788146"
+          ],
+          "percent": 4.2,
+          "count": 5
+        },
+        {
+          "label": "react",
+          "supporting_ids": [
+            "adzuna:6000570381",
+            "adzuna:6000570306",
+            "adzuna:5996788146",
+            "adzuna:5994794732",
+            "adzuna:5989972318"
+          ],
+          "percent": 4.2,
+          "count": 5
+        },
+        {
+          "label": "software development",
+          "supporting_ids": [
+            "adzuna:5975258382",
+            "adzuna:5975258363",
+            "adzuna:5973283770",
+            "adzuna:5972841828",
+            "adzuna:5989976862"
+          ],
+          "percent": 4.2,
+          "count": 5
+        },
+        {
+          "label": "sql server",
+          "supporting_ids": [
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5994795620"
+          ],
+          "percent": 4.2,
+          "count": 5
+        },
+        {
+          "label": "vue.js",
+          "supporting_ids": [
+            "adzuna:6000451682",
+            "adzuna:6000451685",
+            "adzuna:6000451679",
+            "adzuna:6000451678",
+            "adzuna:5994795620"
+          ],
+          "percent": 4.2,
+          "count": 5
+        },
+        {
+          "label": "ai",
+          "supporting_ids": [
+            "adzuna:5998082085",
+            "adzuna:5998081971",
+            "adzuna:5979854781",
+            "adzuna:5994794732"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "back-end",
+          "supporting_ids": [
+            "adzuna:6000695368",
+            "adzuna:6000692375",
+            "adzuna:6000491318",
+            "adzuna:6000490841"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "cybersecurity",
+          "supporting_ids": [
+            "adzuna:5975258382",
+            "adzuna:5975258363",
+            "adzuna:5973283770",
+            "adzuna:5972841828"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "devops",
+          "supporting_ids": [
+            "adzuna:6000695368",
+            "adzuna:6000692375",
+            "adzuna:6000491318",
+            "adzuna:6000490841"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "front-end",
+          "supporting_ids": [
+            "adzuna:6000695368",
+            "adzuna:6000692375",
+            "adzuna:6000491318",
+            "adzuna:6000490841"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "infrastructure automation",
+          "supporting_ids": [
+            "adzuna:5975258382",
+            "adzuna:5975258363",
+            "adzuna:5973283770",
+            "adzuna:5972841828"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "microservices",
+          "supporting_ids": [
+            "adzuna:6000583425",
+            "adzuna:6000583274",
+            "adzuna:6000488072",
+            "adzuna:5991332329"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "systems monitoring",
+          "supporting_ids": [
+            "adzuna:5975258382",
+            "adzuna:5975258363",
+            "adzuna:5973283770",
+            "adzuna:5972841828"
+          ],
+          "percent": 3.4,
+          "count": 4
+        },
+        {
+          "label": "generative ai",
+          "supporting_ids": [
+            "adzuna:6000452337",
+            "adzuna:5999138168",
+            "adzuna:5979854781"
+          ],
+          "percent": 2.5,
+          "count": 3
+        },
+        {
+          "label": "spring boot",
+          "supporting_ids": [
+            "adzuna:6000583425",
+            "adzuna:6000570381",
+            "adzuna:6000488072"
+          ],
+          "percent": 2.5,
+          "count": 3
+        },
+        {
+          "label": "agentic ai",
+          "supporting_ids": [
+            "adzuna:5991787657",
+            "adzuna:5991095946"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "angular",
+          "supporting_ids": [
+            "adzuna:6000570381",
+            "adzuna:5996890207"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "automation",
+          "supporting_ids": [
+            "adzuna:5999138168",
+            "adzuna:5996744182"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "aws cloud",
+          "supporting_ids": [
+            "adzuna:6000583425",
+            "adzuna:6000488072"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "azure functions",
+          "supporting_ids": [
+            "adzuna:6000583274",
+            "adzuna:6000565298"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "C++",
+          "supporting_ids": [
+            "adzuna:6000556152",
+            "adzuna:6000554937"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "ecs",
+          "supporting_ids": [
+            "adzuna:6000583425",
+            "adzuna:6000564047"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "hybrid cloud infrastructure",
+          "supporting_ids": [
+            "adzuna:5998082085",
+            "adzuna:5998081971"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "SQL",
+          "supporting_ids": [
+            "adzuna:5999928661",
+            "adzuna:5986473462"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "workflow orchestration",
+          "supporting_ids": [
+            "adzuna:5991787657",
+            "adzuna:5991095946"
+          ],
+          "percent": 1.7,
+          "count": 2
+        },
+        {
+          "label": "ab initio",
+          "supporting_ids": [
+            "adzuna:6000564878"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "advanced analytics",
+          "supporting_ids": [
+            "adzuna:6000452337"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "agentforce",
+          "supporting_ids": [
+            "adzuna:5996744182"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "agile",
+          "supporting_ids": [
+            "adzuna:5981365158"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ai agents",
+          "supporting_ids": [
+            "adzuna:6000565021"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ai frameworks",
+          "supporting_ids": [
+            "adzuna:5989972318"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ai integration",
+          "supporting_ids": [
+            "adzuna:5999928819"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ai-assisted development",
+          "supporting_ids": [
+            "adzuna:5989972318"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ai-assisted software development",
+          "supporting_ids": [
+            "adzuna:5999928602"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ai/llm",
+          "supporting_ids": [
+            "adzuna:5996744182"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "amazon web services (aws)",
+          "supporting_ids": [
+            "adzuna:6000646528"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "android",
+          "supporting_ids": [
+            "adzuna:5991325669"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "api gateways",
+          "supporting_ids": [
+            "adzuna:5991325669"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "apis",
+          "supporting_ids": [
+            "adzuna:5989972318"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "application integration",
+          "supporting_ids": [
+            "adzuna:5999928602"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "applications systems analysis",
+          "supporting_ids": [
+            "adzuna:5998069945"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "artificial intelligence",
+          "supporting_ids": [
+            "adzuna:5979854781"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "aws bedrock",
+          "supporting_ids": [
+            "adzuna:6000565021"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "azure",
+          "supporting_ids": [
+            "adzuna:6000563923"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "azure cosmos db",
+          "supporting_ids": [
+            "adzuna:6000583274"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "backend",
+          "supporting_ids": [
+            "adzuna:5989976862"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "backend architecture",
+          "supporting_ids": [
+            "adzuna:5997438880"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "backend microservices",
+          "supporting_ids": [
+            "adzuna:5991325669"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ccl",
+          "supporting_ids": [
+            "adzuna:5986473462"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "cloud",
+          "supporting_ids": [
+            "adzuna:5994794732"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "containers",
+          "supporting_ids": [
+            "adzuna:6000564047"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "data engineering",
+          "supporting_ids": [
+            "adzuna:6000452616"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "data stores",
+          "supporting_ids": [
+            "adzuna:5991325669"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "database development",
+          "supporting_ids": [
+            "adzuna:5999928602"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "databricks",
+          "supporting_ids": [
+            "adzuna:6000563923"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "dsp",
+          "supporting_ids": [
+            "adzuna:6000554937"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "dynamics 365",
+          "supporting_ids": [
+            "adzuna:6000565298"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "embedded flight software",
+          "supporting_ids": [
+            "adzuna:5994240755"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "event pipelines",
+          "supporting_ids": [
+            "adzuna:5991325669"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "frontend",
+          "supporting_ids": [
+            "adzuna:5989976862"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "frontend development",
+          "supporting_ids": [
+            "adzuna:5999928602"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "full-stack application development",
+          "supporting_ids": [
+            "adzuna:5999928819"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "google cloud",
+          "supporting_ids": [
+            "adzuna:6000564878"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "iam",
+          "supporting_ids": [
+            "adzuna:5989800694"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ios",
+          "supporting_ids": [
+            "adzuna:5991325669"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ipc",
+          "supporting_ids": [
+            "adzuna:6000500419"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "j2ee",
+          "supporting_ids": [
+            "adzuna:6000583425"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "lambda",
+          "supporting_ids": [
+            "adzuna:6000583425"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "large language models",
+          "supporting_ids": [
+            "adzuna:5989972318"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "linux",
+          "supporting_ids": [
+            "adzuna:6000554937"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "live streaming",
+          "supporting_ids": [
+            "adzuna:5999313865"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "llms",
+          "supporting_ids": [
+            "adzuna:6000563923"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "low-code development",
+          "supporting_ids": [
+            "adzuna:5999928602"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "low-code technologies",
+          "supporting_ids": [
+            "adzuna:5999928819"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "middleware",
+          "supporting_ids": [
+            "adzuna:6000500419"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "ml",
+          "supporting_ids": [
+            "adzuna:5979854781"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "model context protocol (mcp)",
+          "supporting_ids": [
+            "adzuna:6000565021"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "next.js",
+          "supporting_ids": [
+            "adzuna:6000658792"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "oracle forms 19c",
+          "supporting_ids": [
+            "adzuna:5981197101"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "oracle pl/sql",
+          "supporting_ids": [
+            "adzuna:5981197101"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "oracle reports",
+          "supporting_ids": [
+            "adzuna:5981197101"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "PostgreSQL",
+          "supporting_ids": [
+            "adzuna:6000658792"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "programming",
+          "supporting_ids": [
+            "adzuna:5998069945"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "relational database development",
+          "supporting_ids": [
+            "adzuna:5999928819"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "relational databases",
+          "supporting_ids": [
+            "adzuna:5999928661"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "restful apis",
+          "supporting_ids": [
+            "adzuna:6000583425"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "s3",
+          "supporting_ids": [
+            "adzuna:6000583425"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "salesforce",
+          "supporting_ids": [
+            "adzuna:5996744182"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "serverless",
+          "supporting_ids": [
+            "adzuna:6000564047"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "servicenow",
+          "supporting_ids": [
+            "adzuna:5979854781"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "siebel",
+          "supporting_ids": [
+            "adzuna:6000565298"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "sns",
+          "supporting_ids": [
+            "adzuna:6000583425"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "software engineering",
+          "supporting_ids": [
+            "adzuna:5979854781"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "spring",
+          "supporting_ids": [
+            "adzuna:6000563872"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "springboot",
+          "supporting_ids": [
+            "adzuna:6000563872"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "sqs",
+          "supporting_ids": [
+            "adzuna:6000583425"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "terraform",
+          "supporting_ids": [
+            "adzuna:6000646528"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "test automation",
+          "supporting_ids": [
+            "adzuna:5999928911"
+          ],
+          "percent": 0.8,
+          "count": 1
+        },
+        {
+          "label": "web apis",
+          "supporting_ids": [
+            "adzuna:6000583274"
+          ],
+          "percent": 0.8,
+          "count": 1
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "median": 140200.0,
+        "p25": 123771.62,
+        "p75": 165150.0,
+        "supporting_ids": [
+          "adzuna:6000755058",
+          "adzuna:6000695834",
+          "adzuna:6000673483",
+          "adzuna:6000658792",
+          "adzuna:6000584058",
+          "adzuna:6000583990",
+          "adzuna:6000583425",
+          "adzuna:6000583274",
+          "adzuna:6000570381",
+          "adzuna:6000570306",
+          "adzuna:6000565298",
+          "adzuna:6000565021",
+          "adzuna:6000564970",
+          "adzuna:6000564878",
+          "adzuna:6000564047",
+          "adzuna:6000556917",
+          "adzuna:6000554937",
+          "adzuna:6000554955",
+          "adzuna:6000451682",
+          "adzuna:6000451685",
+          "adzuna:5999313865",
+          "adzuna:5997949172",
+          "adzuna:5997464678",
+          "adzuna:5995991900",
+          "adzuna:5995879378",
+          "adzuna:5995877229",
+          "adzuna:5991095946",
+          "adzuna:5987874476",
+          "adzuna:5986400434",
+          "adzuna:5981197101",
+          "adzuna:5972841828",
+          "adzuna:6000451679",
+          "adzuna:6000451678",
+          "adzuna:5999538581",
+          "adzuna:5997438880",
+          "adzuna:5995541984"
+        ],
+        "disclosed_count": 36,
+        "disclosure_percent": 30.3,
+        "estimated_count": 83,
+        "exclusions": {
+          "estimated": 83
+        },
+        "valid_count": 36
+      },
+      "dated_ids": [
+        "adzuna:6000755058",
+        "adzuna:6000695834",
+        "adzuna:6000695368",
+        "adzuna:6000692375",
+        "adzuna:6000673483",
+        "adzuna:6000658792",
+        "adzuna:6000646528",
+        "adzuna:6000584058",
+        "adzuna:6000583990",
+        "adzuna:6000583425",
+        "adzuna:6000583274",
+        "adzuna:6000583210",
+        "adzuna:6000570381",
+        "adzuna:6000570306",
+        "adzuna:6000565298",
+        "adzuna:6000565021",
+        "adzuna:6000564970",
+        "adzuna:6000564878",
+        "adzuna:6000564047",
+        "adzuna:6000563923",
+        "adzuna:6000563872",
+        "adzuna:6000556917",
+        "adzuna:6000556152",
+        "adzuna:6000554937",
+        "adzuna:6000554955",
+        "adzuna:6000500419",
+        "adzuna:6000491318",
+        "adzuna:6000490841",
+        "adzuna:6000488072",
+        "adzuna:6000452616",
+        "adzuna:6000452601",
+        "adzuna:6000452621",
+        "adzuna:6000452337",
+        "adzuna:6000452146",
+        "adzuna:6000451682",
+        "adzuna:6000451685",
+        "adzuna:5999924411",
+        "adzuna:5999313865",
+        "adzuna:5999248328",
+        "adzuna:5999138168",
+        "adzuna:5998964466",
+        "adzuna:5998082085",
+        "adzuna:5998081971",
+        "adzuna:5998078449",
+        "adzuna:5997949172",
+        "adzuna:5997464678",
+        "adzuna:5996744182",
+        "adzuna:5996249858",
+        "adzuna:5996114415",
+        "adzuna:5995991900",
+        "adzuna:5995879378",
+        "adzuna:5995877229",
+        "adzuna:5994797191",
+        "adzuna:5994240755",
+        "adzuna:5999928911",
+        "adzuna:5999928819",
+        "adzuna:5999928661",
+        "adzuna:5999928602",
+        "adzuna:5996261307",
+        "adzuna:5996253413",
+        "adzuna:5991787657",
+        "adzuna:5991332329",
+        "adzuna:5991328068",
+        "adzuna:5991095946",
+        "adzuna:5990067081",
+        "adzuna:5989806463",
+        "adzuna:5988266922",
+        "adzuna:5988266932",
+        "adzuna:5988266923",
+        "adzuna:5988036640",
+        "adzuna:5987874476",
+        "adzuna:5986473462",
+        "adzuna:5986400434",
+        "adzuna:5984914881",
+        "adzuna:5981365158",
+        "adzuna:5981197101",
+        "adzuna:5981044072",
+        "adzuna:5981042717",
+        "adzuna:5980909711",
+        "adzuna:5979854781",
+        "adzuna:5975258480",
+        "adzuna:5975258382",
+        "adzuna:5975258363",
+        "adzuna:5975100083",
+        "adzuna:5973283770",
+        "adzuna:5973283034",
+        "adzuna:5972841828",
+        "adzuna:5966761231",
+        "adzuna:6000451679",
+        "adzuna:6000451678",
+        "adzuna:5999906042",
+        "adzuna:5999906028",
+        "adzuna:5999906055",
+        "adzuna:5999538581",
+        "adzuna:5998794952",
+        "adzuna:5998794983",
+        "adzuna:5998112755",
+        "adzuna:5998107872",
+        "adzuna:5998069945",
+        "adzuna:5998043567",
+        "adzuna:5997438880",
+        "adzuna:5996890207",
+        "adzuna:5996788146",
+        "adzuna:5996742186",
+        "adzuna:5996257499",
+        "adzuna:5995541984",
+        "adzuna:5995244156",
+        "adzuna:5994795620",
+        "adzuna:5994794732",
+        "adzuna:5994453869",
+        "adzuna:5994220212",
+        "adzuna:5991331742",
+        "adzuna:5991331747",
+        "adzuna:5991325669",
+        "adzuna:5991191023",
+        "adzuna:5990585593",
+        "adzuna:5989976862",
+        "adzuna:5989972318",
+        "adzuna:5989800694"
+      ],
+      "employer_count": 63,
+      "employer_label_count": 119,
+      "analysed_ids": [
+        "adzuna:6000755058",
+        "adzuna:6000695834",
+        "adzuna:6000695368",
+        "adzuna:6000692375",
+        "adzuna:6000673483",
+        "adzuna:6000658792",
+        "adzuna:6000646528",
+        "adzuna:6000584058",
+        "adzuna:6000583990",
+        "adzuna:6000583425",
+        "adzuna:6000583274",
+        "adzuna:6000583210",
+        "adzuna:6000570381",
+        "adzuna:6000570306",
+        "adzuna:6000565298",
+        "adzuna:6000565021",
+        "adzuna:6000564970",
+        "adzuna:6000564878",
+        "adzuna:6000564047",
+        "adzuna:6000563923",
+        "adzuna:6000563872",
+        "adzuna:6000556917",
+        "adzuna:6000556152",
+        "adzuna:6000554937",
+        "adzuna:6000554955",
+        "adzuna:6000500419",
+        "adzuna:6000491318",
+        "adzuna:6000490841",
+        "adzuna:6000488072",
+        "adzuna:6000452616",
+        "adzuna:6000452601",
+        "adzuna:6000452621",
+        "adzuna:6000452337",
+        "adzuna:6000452146",
+        "adzuna:6000451682",
+        "adzuna:6000451685",
+        "adzuna:5999924411",
+        "adzuna:5999313865",
+        "adzuna:5999248328",
+        "adzuna:5999138168",
+        "adzuna:5998964466",
+        "adzuna:5998082085",
+        "adzuna:5998081971",
+        "adzuna:5998078449",
+        "adzuna:5997949172",
+        "adzuna:5997464678",
+        "adzuna:5996744182",
+        "adzuna:5996249858",
+        "adzuna:5996114415",
+        "adzuna:5995991900",
+        "adzuna:5995879378",
+        "adzuna:5995877229",
+        "adzuna:5994797191",
+        "adzuna:5994240755",
+        "adzuna:5999928911",
+        "adzuna:5999928819",
+        "adzuna:5999928661",
+        "adzuna:5999928602",
+        "adzuna:5996261307",
+        "adzuna:5996253413",
+        "adzuna:5991787657",
+        "adzuna:5991332329",
+        "adzuna:5991328068",
+        "adzuna:5991095946",
+        "adzuna:5990067081",
+        "adzuna:5989806463",
+        "adzuna:5988266922",
+        "adzuna:5988266932",
+        "adzuna:5988266923",
+        "adzuna:5988036640",
+        "adzuna:5987874476",
+        "adzuna:5986473462",
+        "adzuna:5986400434",
+        "adzuna:5984914881",
+        "adzuna:5981365158",
+        "adzuna:5981197101",
+        "adzuna:5981044072",
+        "adzuna:5981042717",
+        "adzuna:5980909711",
+        "adzuna:5979854781",
+        "adzuna:5975258480",
+        "adzuna:5975258382",
+        "adzuna:5975258363",
+        "adzuna:5975100083",
+        "adzuna:5973283770",
+        "adzuna:5973283034",
+        "adzuna:5972841828",
+        "adzuna:5966761231",
+        "adzuna:6000451679",
+        "adzuna:6000451678",
+        "adzuna:5999906042",
+        "adzuna:5999906028",
+        "adzuna:5999906055",
+        "adzuna:5999538581",
+        "adzuna:5998794952",
+        "adzuna:5998794983",
+        "adzuna:5998112755",
+        "adzuna:5998107872",
+        "adzuna:5998069945",
+        "adzuna:5998043567",
+        "adzuna:5997438880",
+        "adzuna:5996890207",
+        "adzuna:5996788146",
+        "adzuna:5996742186",
+        "adzuna:5996257499",
+        "adzuna:5995541984",
+        "adzuna:5995244156",
+        "adzuna:5994795620",
+        "adzuna:5994794732",
+        "adzuna:5994453869",
+        "adzuna:5994220212",
+        "adzuna:5991331742",
+        "adzuna:5991331747",
+        "adzuna:5991325669",
+        "adzuna:5991191023",
+        "adzuna:5990585593",
+        "adzuna:5989976862",
+        "adzuna:5989972318",
+        "adzuna:5989800694"
+      ]
+    }
+  },
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "lower": 123771.62,
+      "upper": 165150.0,
+      "period": "annual"
+    },
+    "priority_skills": [
+      "AWS",
+      "java",
+      "Python"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Hard to fill",
+    "reason": "The sample shows substantial recent posting activity across employers."
+  },
+  "run_notes": {
+    "original_request": "Engineer, Texas",
+    "resolved_request": {
+      "role": "Software Engineer",
+      "location": "Texas",
+      "country": "us",
+      "seniority": null,
+      "work_arrangement": null,
+      "currency": null
+    },
+    "clarifications": [
+      {
+        "questions": [
+          "What specific discipline of engineer are you looking for (e.g., Software, Mechanical, Civil)?",
+          "What level of seniority is required for this role?"
+        ],
+        "answers": [
+          "Software Engineer",
+          "No seniority preference."
+        ]
+      }
+    ],
+    "search_assumptions": [
+      "Initial lookback is 30 days. Target is 12 postings.",
+      "Seniority was unspecified, so all levels are eligible.",
+      "Work arrangement was unspecified, so all arrangements are eligible.",
+      "Adzuna salary values use the market currency USD."
+    ],
+    "search_retries": 0,
+    "relevant_postings": 119,
+    "analysed_postings": 119,
+    "salary_disclosure_percent": 30.3,
+    "valid_salary_postings": 36,
+    "failures": [],
+    "search_log": [
+      "Search 1: Software Engineer, Software Development Engineer, Software Applications Engineer, Full Stack Software Engineer within 30 days. Received 8 pages and 160 usable rows.",
+      "130 rows matched this search. 119 unique relevant postings collected."
+    ],
+    "limitations": [
+      "The posting count is a sample of employer demand. The hiring outlook is a directional proxy with no candidate-supply or time-to-hire data.",
+      "Annual pay assumes 12 months or 2,080 hours for explicitly monthly or hourly values. Adzuna bounds without a period are treated as annual.",
+      "Compensation uses a single currency. Exchange rates are unavailable. At least three comparable disclosed observations are required for quartiles.",
+      "Descriptions were unavailable for 0 postings and shortened for 0 before extraction.",
+      "Discarded 1 extracted skill mentions that could not be verified in their descriptions."
+    ],
+    "evidence": [
+      {
+        "posting_id": "adzuna:6000755058",
+        "source_id": "6000755058",
+        "url": "https://www.adzuna.com/details/6000755058?utm_medium=api",
+        "title": "Software Development Engineer",
+        "employer": "McKesson"
+      },
+      {
+        "posting_id": "adzuna:6000695834",
+        "source_id": "6000695834",
+        "url": "https://www.adzuna.com/land/ad/6000695834?se=DhuJBvn18RGc3aqFYKjSxw&utm_medium=api&v=A647005451C3B169BC7D77FC304BC46C0EF5C145",
+        "title": "Software Engineer 1 (Mainframe/Cobol)",
+        "employer": "U.S. Bank"
+      },
+      {
+        "posting_id": "adzuna:6000695368",
+        "source_id": "6000695368",
+        "url": "https://www.adzuna.com/land/ad/6000695368?se=DhuJBvn18RGc3aqFYKjSxw&utm_medium=api&v=8814DEDFE70084F40ACB9D69A33D41E1DB21C4DC",
+        "title": "Software Engineer (part-time work from home) - AI Trainer",
+        "employer": "DataAnnotation"
+      },
+      {
+        "posting_id": "adzuna:6000692375",
+        "source_id": "6000692375",
+        "url": "https://www.adzuna.com/land/ad/6000692375?se=DhuJBvn18RGc3aqFYKjSxw&utm_medium=api&v=84713D7A30004CFFB7E42436B3074BB4EEDD4902",
+        "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "employer": "DataAnnotation"
+      },
+      {
+        "posting_id": "adzuna:6000673483",
+        "source_id": "6000673483",
+        "url": "https://www.adzuna.com/details/6000673483?utm_medium=api",
+        "title": "Senior Software Engineer I, Product Partnerships",
+        "employer": "Braze"
+      },
+      {
+        "posting_id": "adzuna:6000658792",
+        "source_id": "6000658792",
+        "url": "https://www.adzuna.com/details/6000658792?utm_medium=api",
+        "title": "Senior Software Engineer",
+        "employer": "Cowen Enterprises Group"
+      },
+      {
+        "posting_id": "adzuna:6000646528",
+        "source_id": "6000646528",
+        "url": "https://www.adzuna.com/details/6000646528?utm_medium=api",
+        "title": "Staff Software Engineer, Enterprise Infrastructure",
+        "employer": "T1 Energy"
+      },
+      {
+        "posting_id": "adzuna:6000584058",
+        "source_id": "6000584058",
+        "url": "https://www.adzuna.com/details/6000584058?utm_medium=api",
+        "title": "Senior Software Engineer",
+        "employer": "TekWissen LLC"
+      },
+      {
+        "posting_id": "adzuna:6000583990",
+        "source_id": "6000583990",
+        "url": "https://www.adzuna.com/details/6000583990?utm_medium=api",
+        "title": "Software Engineer - REMOTE",
+        "employer": "The Structures Company"
+      },
+      {
+        "posting_id": "adzuna:6000583425",
+        "source_id": "6000583425",
+        "url": "https://www.adzuna.com/details/6000583425?utm_medium=api",
+        "title": "Java Senior Software Engineer",
+        "employer": "ReqRoute,Inc"
+      },
+      {
+        "posting_id": "adzuna:6000583274",
+        "source_id": "6000583274",
+        "url": "https://www.adzuna.com/details/6000583274?utm_medium=api",
+        "title": "Senior .NET Full-Stack Software Engineer",
+        "employer": "VDart Inc"
+      },
+      {
+        "posting_id": "adzuna:6000583210",
+        "source_id": "6000583210",
+        "url": "https://www.adzuna.com/details/6000583210?utm_medium=api",
+        "title": "Summer 2027 FinTech Platforms Software Engineer Internship",
+        "employer": "T-Mobile USA, Inc."
+      },
+      {
+        "posting_id": "adzuna:6000570381",
+        "source_id": "6000570381",
+        "url": "https://www.adzuna.com/details/6000570381?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer – Java/Spring Boot & Angular/React",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000570306",
+        "source_id": "6000570306",
+        "url": "https://www.adzuna.com/details/6000570306?utm_medium=api",
+        "title": "Full Stack Software Engineer – Python, React & AWS",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000565298",
+        "source_id": "6000565298",
+        "url": "https://www.adzuna.com/details/6000565298?utm_medium=api",
+        "title": "Senior CRM Software Engineer – Siebel / Dynamics 365",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000565021",
+        "source_id": "6000565021",
+        "url": "https://www.adzuna.com/details/6000565021?utm_medium=api",
+        "title": "Software Engineer-Other - Advanced",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000564970",
+        "source_id": "6000564970",
+        "url": "https://www.adzuna.com/details/6000564970?utm_medium=api",
+        "title": "Senior Software Engineer – Agentic AI Platform",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000564878",
+        "source_id": "6000564878",
+        "url": "https://www.adzuna.com/details/6000564878?utm_medium=api",
+        "title": "Senior Software Engineer- Ab Initio Developer",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000564047",
+        "source_id": "6000564047",
+        "url": "https://www.adzuna.com/details/6000564047?utm_medium=api",
+        "title": "Software Engineer-Other - Advanced",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000563923",
+        "source_id": "6000563923",
+        "url": "https://www.adzuna.com/details/6000563923?utm_medium=api",
+        "title": "Software Engineer",
+        "employer": "Genesis10"
+      },
+      {
+        "posting_id": "adzuna:6000563872",
+        "source_id": "6000563872",
+        "url": "https://www.adzuna.com/details/6000563872?utm_medium=api",
+        "title": "Software Engineer-Other - Advanced",
+        "employer": "Pinnacle Technical Resources"
+      },
+      {
+        "posting_id": "adzuna:6000556917",
+        "source_id": "6000556917",
+        "url": "https://www.adzuna.com/details/6000556917?utm_medium=api",
+        "title": "Software Applications Engineer",
+        "employer": "BC Forward"
+      },
+      {
+        "posting_id": "adzuna:6000556152",
+        "source_id": "6000556152",
+        "url": "https://www.adzuna.com/details/6000556152?utm_medium=api",
+        "title": "Sr. Software Engineer (C++)",
+        "employer": "Drevol"
+      },
+      {
+        "posting_id": "adzuna:6000554937",
+        "source_id": "6000554937",
+        "url": "https://www.adzuna.com/details/6000554937?utm_medium=api",
+        "title": "Senior Embedded Software Engineer",
+        "employer": "Russ Hadick & Associates"
+      },
+      {
+        "posting_id": "adzuna:6000554955",
+        "source_id": "6000554955",
+        "url": "https://www.adzuna.com/details/6000554955?utm_medium=api",
+        "title": "Software Engineer (Hybrid) - 29368",
+        "employer": "HII's Mission Technologies division"
+      },
+      {
+        "posting_id": "adzuna:6000500419",
+        "source_id": "6000500419",
+        "url": "https://www.adzuna.com/details/6000500419?utm_medium=api",
+        "title": "Senior Software Engineer, AV Frameworks",
+        "employer": "General Motors"
+      },
+      {
+        "posting_id": "adzuna:6000491318",
+        "source_id": "6000491318",
+        "url": "https://www.adzuna.com/land/ad/6000491318?se=NPUFB_n18RGzgIA4ZOf65g&utm_medium=api&v=0D051F20DEC3BE23B8E0EA505A7B7C4F1E0EF09D",
+        "title": "Software Engineer (part-time work from home) - AI Trainer",
+        "employer": "DataAnnotation"
+      },
+      {
+        "posting_id": "adzuna:6000490841",
+        "source_id": "6000490841",
+        "url": "https://www.adzuna.com/land/ad/6000490841?se=NPUFB_n18RGzgIA4ZOf65g&utm_medium=api&v=58A1D069008AD58625F10FBAD4D8BA21716D7908",
+        "title": "Software Engineer (part-time work from home) - AI Trainer",
+        "employer": "DataAnnotation"
+      },
+      {
+        "posting_id": "adzuna:6000488072",
+        "source_id": "6000488072",
+        "url": "https://www.adzuna.com/land/ad/6000488072?se=NPUFB_n18RGzgIA4ZOf65g&utm_medium=api&v=40E9BD1EAE3B979290E007C69562293A1CB1508A",
+        "title": "Senior Software Engineer",
+        "employer": "Judge Group, Inc."
+      },
+      {
+        "posting_id": "adzuna:6000452616",
+        "source_id": "6000452616",
+        "url": "https://www.adzuna.com/details/6000452616?utm_medium=api",
+        "title": "Lead Software Engineer - Data, AI, ML",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:6000452601",
+        "source_id": "6000452601",
+        "url": "https://www.adzuna.com/details/6000452601?utm_medium=api",
+        "title": "Software Engineer III - Data & AI",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:6000452621",
+        "source_id": "6000452621",
+        "url": "https://www.adzuna.com/details/6000452621?utm_medium=api",
+        "title": "Lead Software Engineer - Java, Spring, Kafka",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:6000452337",
+        "source_id": "6000452337",
+        "url": "https://www.adzuna.com/details/6000452337?utm_medium=api",
+        "title": "GPS HST Software Engineer III",
+        "employer": "Deloitte"
+      },
+      {
+        "posting_id": "adzuna:6000452146",
+        "source_id": "6000452146",
+        "url": "https://www.adzuna.com/details/6000452146?utm_medium=api",
+        "title": "Flight Software Engineer",
+        "employer": "Mclaurin Aerospace"
+      },
+      {
+        "posting_id": "adzuna:6000451682",
+        "source_id": "6000451682",
+        "url": "https://www.adzuna.com/details/6000451682?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer",
+        "employer": "Maximus"
+      },
+      {
+        "posting_id": "adzuna:6000451685",
+        "source_id": "6000451685",
+        "url": "https://www.adzuna.com/details/6000451685?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer",
+        "employer": "Maximus"
+      },
+      {
+        "posting_id": "adzuna:5999924411",
+        "source_id": "5999924411",
+        "url": "https://www.adzuna.com/details/5999924411?utm_medium=api",
+        "title": "Software Engineer - Development",
+        "employer": "Kyndryl"
+      },
+      {
+        "posting_id": "adzuna:5999313865",
+        "source_id": "5999313865",
+        "url": "https://www.adzuna.com/details/5999313865?utm_medium=api",
+        "title": "Software Development Engineer 3, Resi",
+        "employer": "Pushpay"
+      },
+      {
+        "posting_id": "adzuna:5999248328",
+        "source_id": "5999248328",
+        "url": "https://www.adzuna.com/details/5999248328?utm_medium=api",
+        "title": "Software Development Engineer- Product Reliability Engineering",
+        "employer": "Visa"
+      },
+      {
+        "posting_id": "adzuna:5999138168",
+        "source_id": "5999138168",
+        "url": "https://www.adzuna.com/details/5999138168?utm_medium=api",
+        "title": "Software Development Engineer III",
+        "employer": "GM Financial"
+      },
+      {
+        "posting_id": "adzuna:5998964466",
+        "source_id": "5998964466",
+        "url": "https://www.adzuna.com/details/5998964466?utm_medium=api",
+        "title": "Principal, Software Development Engineer",
+        "employer": "Cotality"
+      },
+      {
+        "posting_id": "adzuna:5998082085",
+        "source_id": "5998082085",
+        "url": "https://www.adzuna.com/details/5998082085?utm_medium=api",
+        "title": "Software Engineer II- Full-stack Developer",
+        "employer": "Deloitte"
+      },
+      {
+        "posting_id": "adzuna:5998081971",
+        "source_id": "5998081971",
+        "url": "https://www.adzuna.com/details/5998081971?utm_medium=api",
+        "title": "Software Engineer II- Full-stack Developer",
+        "employer": "Deloitte"
+      },
+      {
+        "posting_id": "adzuna:5998078449",
+        "source_id": "5998078449",
+        "url": "https://www.adzuna.com/details/5998078449?utm_medium=api",
+        "title": "Staff Software Development Engineer",
+        "employer": "CVS Health"
+      },
+      {
+        "posting_id": "adzuna:5997949172",
+        "source_id": "5997949172",
+        "url": "https://www.adzuna.com/details/5997949172?utm_medium=api",
+        "title": "Lead Software Development Engineer",
+        "employer": "Thomson Reuters"
+      },
+      {
+        "posting_id": "adzuna:5997464678",
+        "source_id": "5997464678",
+        "url": "https://www.adzuna.com/details/5997464678?utm_medium=api",
+        "title": "Principal Software Development Engineer (AI Architecture)",
+        "employer": "CVS Health"
+      },
+      {
+        "posting_id": "adzuna:5996744182",
+        "source_id": "5996744182",
+        "url": "https://www.adzuna.com/details/5996744182?utm_medium=api",
+        "title": "Lead Software Engineer - Salesforce Developer(SFDC)- Business Banking",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:5996249858",
+        "source_id": "5996249858",
+        "url": "https://www.adzuna.com/details/5996249858?utm_medium=api",
+        "title": "Principal Software Development Engineer (AI Architecture)",
+        "employer": "CVS Health"
+      },
+      {
+        "posting_id": "adzuna:5996114415",
+        "source_id": "5996114415",
+        "url": "https://www.adzuna.com/details/5996114415?utm_medium=api",
+        "title": "Software Development Engineer (Test), Retail & Marcom Engineering",
+        "employer": "Apple"
+      },
+      {
+        "posting_id": "adzuna:5995991900",
+        "source_id": "5995991900",
+        "url": "https://www.adzuna.com/land/ad/5995991900?se=iPWwB_n18RGJ94TsUReB4g&utm_medium=api&v=79A8C6CF7F3D5349E5056BC443D2CE44F7637704",
+        "title": "Sr. Software Engineer ( Android Developer - Kotlin / Jetpack Compose))",
+        "employer": "U.S. Bank"
+      },
+      {
+        "posting_id": "adzuna:5995879378",
+        "source_id": "5995879378",
+        "url": "https://www.adzuna.com/land/ad/5995879378?se=iPWwB_n18RGJ94TsUReB4g&utm_medium=api&v=03CBF72F59B46D3E477FF1A9C6A9F92080BB5E40",
+        "title": "Embedded Software Development Engineer II, AWS Hardware Engineering Services",
+        "employer": "Amazon"
+      },
+      {
+        "posting_id": "adzuna:5995877229",
+        "source_id": "5995877229",
+        "url": "https://www.adzuna.com/land/ad/5995877229?se=iPWwB_n18RGJ94TsUReB4g&utm_medium=api&v=171D40A7477722087F79A8178259239B27FD5B75",
+        "title": "Software Development Engineer, AWS Vulnerability Management (AVM)",
+        "employer": "Amazon"
+      },
+      {
+        "posting_id": "adzuna:5994797191",
+        "source_id": "5994797191",
+        "url": "https://www.adzuna.com/details/5994797191?utm_medium=api",
+        "title": "Senior Platform Software Engineer (OCI - Developer Platform)",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5994240755",
+        "source_id": "5994240755",
+        "url": "https://www.adzuna.com/land/ad/5994240755?se=iPWwB_n18RGJ94TsUReB4g&utm_medium=api&v=99BEDD408105D346E8F9BEF50BD61EF757E6D2ED",
+        "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+        "employer": "CACI International, Inc."
+      },
+      {
+        "posting_id": "adzuna:5999928911",
+        "source_id": "5999928911",
+        "url": "https://www.adzuna.com/details/5999928911?utm_medium=api",
+        "title": "Application Software Engineer 2",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5999928819",
+        "source_id": "5999928819",
+        "url": "https://www.adzuna.com/details/5999928819?utm_medium=api",
+        "title": "Senior Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5999928661",
+        "source_id": "5999928661",
+        "url": "https://www.adzuna.com/details/5999928661?utm_medium=api",
+        "title": "Application Software Engineer 1",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5999928602",
+        "source_id": "5999928602",
+        "url": "https://www.adzuna.com/details/5999928602?utm_medium=api",
+        "title": "Application Software Engineer 1",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5996261307",
+        "source_id": "5996261307",
+        "url": "https://www.adzuna.com/details/5996261307?utm_medium=api",
+        "title": "Senior Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5996253413",
+        "source_id": "5996253413",
+        "url": "https://www.adzuna.com/details/5996253413?utm_medium=api",
+        "title": "Applications Software Engineer - Industrial Automation",
+        "employer": "Eurofins US Network"
+      },
+      {
+        "posting_id": "adzuna:5991787657",
+        "source_id": "5991787657",
+        "url": "https://www.adzuna.com/details/5991787657?utm_medium=api",
+        "title": "Senior Principal Software Engineer - Applications - IAM Data Services",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:5991332329",
+        "source_id": "5991332329",
+        "url": "https://www.adzuna.com/details/5991332329?utm_medium=api",
+        "title": "Lead Principal Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5991328068",
+        "source_id": "5991328068",
+        "url": "https://www.adzuna.com/details/5991328068?utm_medium=api",
+        "title": "Senior Principal Software Engineer - Applications - IAM Data Services",
+        "employer": "JPMorgan Chase"
+      },
+      {
+        "posting_id": "adzuna:5991095946",
+        "source_id": "5991095946",
+        "url": "https://www.adzuna.com/land/ad/5991095946?se=OkAsCPn18RGj6o5JssM-ew&utm_medium=api&v=28EFFEC124EA3F23939DF0D3369EC35BDB48A845",
+        "title": "Senior Principal Software Engineer - Applications - IAM Data Services",
+        "employer": "JPMorganChase"
+      },
+      {
+        "posting_id": "adzuna:5990067081",
+        "source_id": "5990067081",
+        "url": "https://www.adzuna.com/land/ad/5990067081?se=OkAsCPn18RGj6o5JssM-ew&utm_medium=api&v=7018C095B956293E2317F2609264D3D4F4850588",
+        "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+        "employer": "Oracle Corporation"
+      },
+      {
+        "posting_id": "adzuna:5989806463",
+        "source_id": "5989806463",
+        "url": "https://www.adzuna.com/details/5989806463?utm_medium=api",
+        "title": "Senior Security Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5988266922",
+        "source_id": "5988266922",
+        "url": "https://www.adzuna.com/details/5988266922?utm_medium=api",
+        "title": "Mainframe Application Modernization Software Engineer and Architect",
+        "employer": "Deloitte"
+      },
+      {
+        "posting_id": "adzuna:5988266932",
+        "source_id": "5988266932",
+        "url": "https://www.adzuna.com/details/5988266932?utm_medium=api",
+        "title": "Mainframe Application Modernization Software Engineer and Architect",
+        "employer": "Deloitte"
+      },
+      {
+        "posting_id": "adzuna:5988266923",
+        "source_id": "5988266923",
+        "url": "https://www.adzuna.com/details/5988266923?utm_medium=api",
+        "title": "Mainframe Application Modernization Software Engineer and Architect",
+        "employer": "Deloitte"
+      },
+      {
+        "posting_id": "adzuna:5988036640",
+        "source_id": "5988036640",
+        "url": "https://www.adzuna.com/details/5988036640?utm_medium=api",
+        "title": "Sr Software Engineer (Mobile Application)",
+        "employer": "CosmoProf"
+      },
+      {
+        "posting_id": "adzuna:5987874476",
+        "source_id": "5987874476",
+        "url": "https://www.adzuna.com/details/5987874476?utm_medium=api",
+        "title": "Senior Software Engineer, AI & Cloud Applications",
+        "employer": "Western Union"
+      },
+      {
+        "posting_id": "adzuna:5986473462",
+        "source_id": "5986473462",
+        "url": "https://www.adzuna.com/details/5986473462?utm_medium=api",
+        "title": "Application Software Engineer 2",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5986400434",
+        "source_id": "5986400434",
+        "url": "https://www.adzuna.com/details/5986400434?utm_medium=api",
+        "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5984914881",
+        "source_id": "5984914881",
+        "url": "https://www.adzuna.com/details/5984914881?utm_medium=api",
+        "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5981365158",
+        "source_id": "5981365158",
+        "url": "https://www.adzuna.com/details/5981365158?utm_medium=api",
+        "title": "1000000874.Software Engineer Ii.Info Tech - Applications",
+        "employer": "Dallas County"
+      },
+      {
+        "posting_id": "adzuna:5981197101",
+        "source_id": "5981197101",
+        "url": "https://www.adzuna.com/details/5981197101?utm_medium=api",
+        "title": "Senior Software Engineer – Oracle Application Developer",
+        "employer": "Fathom Management LLC"
+      },
+      {
+        "posting_id": "adzuna:5981044072",
+        "source_id": "5981044072",
+        "url": "https://www.adzuna.com/details/5981044072?utm_medium=api",
+        "title": "Principal Software Engineer – Application Security & AI Trust Architecture",
+        "employer": "CISCO Systems"
+      },
+      {
+        "posting_id": "adzuna:5981042717",
+        "source_id": "5981042717",
+        "url": "https://www.adzuna.com/details/5981042717?utm_medium=api",
+        "title": "Software Applications Engineer",
+        "employer": "Cirrus Logic"
+      },
+      {
+        "posting_id": "adzuna:5980909711",
+        "source_id": "5980909711",
+        "url": "https://www.adzuna.com/details/5980909711?utm_medium=api",
+        "title": "Senior Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5979854781",
+        "source_id": "5979854781",
+        "url": "https://www.adzuna.com/details/5979854781?utm_medium=api",
+        "title": "Software Engineer - AI Applications & ServiceNow",
+        "employer": "GovCIO"
+      },
+      {
+        "posting_id": "adzuna:5975258480",
+        "source_id": "5975258480",
+        "url": "https://www.adzuna.com/details/5975258480?utm_medium=api",
+        "title": "Lead Principal Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5975258382",
+        "source_id": "5975258382",
+        "url": "https://www.adzuna.com/details/5975258382?utm_medium=api",
+        "title": "Principal Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5975258363",
+        "source_id": "5975258363",
+        "url": "https://www.adzuna.com/details/5975258363?utm_medium=api",
+        "title": "Principal Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5975100083",
+        "source_id": "5975100083",
+        "url": "https://www.adzuna.com/land/ad/5975100083?se=KB2JCPn18RGJ94TsUReB4g&utm_medium=api&v=C3854342AC9617B447F3D9B3F542DE2EF45D75FC",
+        "title": "Mobile Application Developer - Software Engineer III",
+        "employer": "Bank of America"
+      },
+      {
+        "posting_id": "adzuna:5973283770",
+        "source_id": "5973283770",
+        "url": "https://www.adzuna.com/land/ad/5973283770?se=KB2JCPn18RGJ94TsUReB4g&utm_medium=api&v=0E4655382D6FEB8B4417264845F83E81D6CDF54B",
+        "title": "Principal Application Software Engineer",
+        "employer": "Oracle Corporation"
+      },
+      {
+        "posting_id": "adzuna:5973283034",
+        "source_id": "5973283034",
+        "url": "https://www.adzuna.com/land/ad/5973283034?se=KB2JCPn18RGJ94TsUReB4g&utm_medium=api&v=DA10DFB1C0B482BFE29567F29C30D88FE5FDD974",
+        "title": "Software Applications Engineer",
+        "employer": "BCforward"
+      },
+      {
+        "posting_id": "adzuna:5972841828",
+        "source_id": "5972841828",
+        "url": "https://www.adzuna.com/details/5972841828?utm_medium=api",
+        "title": "Principal Application Software Engineer",
+        "employer": "Oracle"
+      },
+      {
+        "posting_id": "adzuna:5966761231",
+        "source_id": "5966761231",
+        "url": "https://www.adzuna.com/details/5966761231?utm_medium=api",
+        "title": "Software Engineer II - Application Development and Support",
+        "employer": "Frost Bank"
+      },
+      {
+        "posting_id": "adzuna:6000451679",
+        "source_id": "6000451679",
+        "url": "https://www.adzuna.com/details/6000451679?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer",
+        "employer": "Maximus"
+      },
+      {
+        "posting_id": "adzuna:6000451678",
+        "source_id": "6000451678",
+        "url": "https://www.adzuna.com/details/6000451678?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer",
+        "employer": "Maximus"
+      },
+      {
+        "posting_id": "adzuna:5999906042",
+        "source_id": "5999906042",
+        "url": "https://www.adzuna.com/details/5999906042?utm_medium=api",
+        "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+        "employer": "Cisco"
+      },
+      {
+        "posting_id": "adzuna:5999906028",
+        "source_id": "5999906028",
+        "url": "https://www.adzuna.com/details/5999906028?utm_medium=api",
+        "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+        "employer": "Cisco"
+      },
+      {
+        "posting_id": "adzuna:5999906055",
+        "source_id": "5999906055",
+        "url": "https://www.adzuna.com/details/5999906055?utm_medium=api",
+        "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+        "employer": "Cisco"
+      },
+      {
+        "posting_id": "adzuna:5999538581",
+        "source_id": "5999538581",
+        "url": "https://www.adzuna.com/details/5999538581?utm_medium=api",
+        "title": "Senior Software Engineer - Full Stack",
+        "employer": "Vizient"
+      },
+      {
+        "posting_id": "adzuna:5998794952",
+        "source_id": "5998794952",
+        "url": "https://www.adzuna.com/details/5998794952?utm_medium=api",
+        "title": "Lead Software Engineer - Java/Full Stack",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:5998794983",
+        "source_id": "5998794983",
+        "url": "https://www.adzuna.com/details/5998794983?utm_medium=api",
+        "title": "Lead Software Engineer - Full Stack/Python/Java/React",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:5998112755",
+        "source_id": "5998112755",
+        "url": "https://www.adzuna.com/details/5998112755?utm_medium=api",
+        "title": "Lead Software Engineer - Java/Full Stack",
+        "employer": "JPMorgan Chase"
+      },
+      {
+        "posting_id": "adzuna:5998107872",
+        "source_id": "5998107872",
+        "url": "https://www.adzuna.com/details/5998107872?utm_medium=api",
+        "title": "Senior Software Engineer - Java Full Stack",
+        "employer": "Hilton"
+      },
+      {
+        "posting_id": "adzuna:5998069945",
+        "source_id": "5998069945",
+        "url": "https://www.adzuna.com/details/5998069945?utm_medium=api",
+        "title": "Full Stack Software Engineer - Vice President",
+        "employer": "Citigroup"
+      },
+      {
+        "posting_id": "adzuna:5998043567",
+        "source_id": "5998043567",
+        "url": "https://www.adzuna.com/land/ad/5998043567?se=WGT4CPn18RGWpbOVDGNJAQ&utm_medium=api&v=D3D07E701EB28BB28F67056DF5DEF3643AC41F36",
+        "title": "Lead Software Engineer - Java/Full Stack",
+        "employer": "JPMorganChase"
+      },
+      {
+        "posting_id": "adzuna:5997438880",
+        "source_id": "5997438880",
+        "url": "https://www.adzuna.com/details/5997438880?utm_medium=api",
+        "title": "Full-Stack Software Engineer II, Plans",
+        "employer": "Wellfit Technologies"
+      },
+      {
+        "posting_id": "adzuna:5996890207",
+        "source_id": "5996890207",
+        "url": "https://www.adzuna.com/details/5996890207?utm_medium=api",
+        "title": "Full-Stack Software Engineer",
+        "employer": "Shree Narayani Networking Solutions Pvt Ltd"
+      },
+      {
+        "posting_id": "adzuna:5996788146",
+        "source_id": "5996788146",
+        "url": "https://www.adzuna.com/land/ad/5996788146?se=8DRTCfn18RGWpbOVDGNJAQ&utm_medium=api&v=A8F423DF2B87185E7DAC29F695C4D031F3A2850D",
+        "title": "Full Stack Software Engineer - Python, React & AWS",
+        "employer": "PTR Global"
+      },
+      {
+        "posting_id": "adzuna:5996742186",
+        "source_id": "5996742186",
+        "url": "https://www.adzuna.com/details/5996742186?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer",
+        "employer": "Thermon"
+      },
+      {
+        "posting_id": "adzuna:5996257499",
+        "source_id": "5996257499",
+        "url": "https://www.adzuna.com/details/5996257499?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer",
+        "employer": "Humana"
+      },
+      {
+        "posting_id": "adzuna:5995541984",
+        "source_id": "5995541984",
+        "url": "https://www.adzuna.com/details/5995541984?utm_medium=api",
+        "title": "Full-Stack Software Engineer",
+        "employer": "True Talent Solutions Partners"
+      },
+      {
+        "posting_id": "adzuna:5995244156",
+        "source_id": "5995244156",
+        "url": "https://www.adzuna.com/details/5995244156?utm_medium=api",
+        "title": "Lead Software Engineer - Java/Full Stack/React/Cloud/AI",
+        "employer": "JPMorgan Chase Bank, N.A."
+      },
+      {
+        "posting_id": "adzuna:5994795620",
+        "source_id": "5994795620",
+        "url": "https://www.adzuna.com/details/5994795620?utm_medium=api",
+        "title": "Senior Full Stack Software Engineer",
+        "employer": "Maximus"
+      },
+      {
+        "posting_id": "adzuna:5994794732",
+        "source_id": "5994794732",
+        "url": "https://www.adzuna.com/details/5994794732?utm_medium=api",
+        "title": "Lead Software Engineer - Java/Full Stack/React/Cloud/AI",
+        "employer": "JPMorgan Chase"
+      },
+      {
+        "posting_id": "adzuna:5994453869",
+        "source_id": "5994453869",
+        "url": "https://www.adzuna.com/land/ad/5994453869?se=8DRTCfn18RGWpbOVDGNJAQ&utm_medium=api&v=68E4C20920D1BD6F21B70F96AAA5D18CB32D5144",
+        "title": "Lead Software Engineer - Java/Full Stack/React/Cloud/AI",
+        "employer": "JPMorganChase"
+      },
+      {
+        "posting_id": "adzuna:5994220212",
+        "source_id": "5994220212",
+        "url": "https://www.adzuna.com/details/5994220212?utm_medium=api",
+        "title": "Senior Software Engineer - Full Stack",
+        "employer": "DTN"
+      },
+      {
+        "posting_id": "adzuna:5991331742",
+        "source_id": "5991331742",
+        "url": "https://www.adzuna.com/details/5991331742?utm_medium=api",
+        "title": "Full Stack Software Engineer II - C#, .NET, Angular",
+        "employer": "Nelnet"
+      },
+      {
+        "posting_id": "adzuna:5991331747",
+        "source_id": "5991331747",
+        "url": "https://www.adzuna.com/details/5991331747?utm_medium=api",
+        "title": "Full Stack Software Engineer II - C#, .NET, Angular",
+        "employer": "Nelnet"
+      },
+      {
+        "posting_id": "adzuna:5991325669",
+        "source_id": "5991325669",
+        "url": "https://www.adzuna.com/details/5991325669?utm_medium=api",
+        "title": "Principal Software Engineer - Full Stack Native Mobile & Digital Experience",
+        "employer": "Highmark Health"
+      },
+      {
+        "posting_id": "adzuna:5991191023",
+        "source_id": "5991191023",
+        "url": "https://www.adzuna.com/details/5991191023?utm_medium=api",
+        "title": "Software Engineer - Full Stack",
+        "employer": "DTN"
+      },
+      {
+        "posting_id": "adzuna:5990585593",
+        "source_id": "5990585593",
+        "url": "https://www.adzuna.com/details/5990585593?utm_medium=api",
+        "title": "Lead Full Stack Software Engineer",
+        "employer": "DTN"
+      },
+      {
+        "posting_id": "adzuna:5989976862",
+        "source_id": "5989976862",
+        "url": "https://www.adzuna.com/land/ad/5989976862?se=8DRTCfn18RGWpbOVDGNJAQ&utm_medium=api&v=B44BB5EDC4FA50405F9F35D3A8E34734B4869959",
+        "title": "Full Stack Software Engineer",
+        "employer": "Charter Global, Inc."
+      },
+      {
+        "posting_id": "adzuna:5989972318",
+        "source_id": "5989972318",
+        "url": "https://www.adzuna.com/land/ad/5989972318?se=8DRTCfn18RGWpbOVDGNJAQ&utm_medium=api&v=0EE534083602471584BA0E3749A6D2D221F8DBAE",
+        "title": "Full Stack Software Engineer - AI @ Austin, TX",
+        "employer": "VBEST Software Inc"
+      },
+      {
+        "posting_id": "adzuna:5989800694",
+        "source_id": "5989800694",
+        "url": "https://www.adzuna.com/details/5989800694?utm_medium=api",
+        "title": "Lead Software Engineer- Java Full Stack / IAM",
+        "employer": "JPMorgan Chase"
+      }
+    ]
+  }
+}
